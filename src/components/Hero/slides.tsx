@@ -1,5 +1,3 @@
-import "@/index.css"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 
 export function slide1Content(){
   return(

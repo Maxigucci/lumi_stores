@@ -2,7 +2,6 @@ import {
   NavigationMenu,
   NavigationMenuContent,
   NavigationMenuItem,
-  NavigationMenuLink,
   NavigationMenuList,
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
@@ -16,7 +15,7 @@ import { cn, isDark } from "@/lib/utils";
 
 export default function Header() {
   return (
-    <header className= {cn(isDark() ? "light": "dark", " text-small bg-background flex items-center justify-between px-s py-xs relative")} style={{}}>
+    <header className= {cn(isDark() ? "light": "dark", " text-small bg-background flex items-center justify-between px-s py-xs relative")}>
       <div className="flex gap-2 items-center" >
         <HamburgerMenu />
         <img src={isDark() ? logoBlack: logoWhite} alt="lumi_logo" className="logo"/>

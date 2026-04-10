@@ -9,6 +9,7 @@ import {slide1Content, slide2Content, slide3Content} from "./slides.tsx"; //Thes
 
 type reactComponent =()=> React.ReactNode;
 type slideObj = {
+  key?: number;
   img?: string;
   Content?: reactComponent;
 }
@@ -27,12 +28,12 @@ export function Slide({img, Content}: slideObj){
   )
 }  
 
-export function EmblaCarousel({className}) {
+export function EmblaCarousel() {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [Autoplay({stopOnInteraction: false})]);
   const [selectedIndex, setSelectedIndex] = useState(0);
-
+  {/*
   const scrollPrev = () => emblaApi?.scrollPrev()
-  const scrollNext = () => emblaApi?.scrollNext()
+  const scrollNext = () => emblaApi?.scrollNext() */}
 
   useEffect(() => {
     if (!emblaApi) return

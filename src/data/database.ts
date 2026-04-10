@@ -1,3 +1,4 @@
+{/*
 import shopItems from "./shop_items.ts";
 
 type ItemCategory = {
@@ -24,3 +25,5 @@ const blogs: Blog[] = [
   {id: 2, title: "", imgLink: "#", bodyLink: ""},
   {id: 3, title: "", imgLink: "#", bodyLink: ""}
 ]
+
+*/}

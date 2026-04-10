@@ -1,6 +1,5 @@
 import {Routes, Route} from "react-router";
 import Header from "@/components/header";
-import InfiniteCarousel from "@/components/Hero/infiniteCarousel";
 import {EmblaCarousel} from "@/components/Hero/carousel";
 
 export default function App() {

@@ -6,6 +6,7 @@ import {slide1Content, slide2Content, slide3Content} from "./slides.tsx"; //Thes
 
 type reactComponent =()=> React.ReactNode;
 type slideObj = {
+  key?: number;
   img?: string;
   Content?: reactComponent;
 }
@@ -16,15 +17,14 @@ const slides: slideObj[] = [
     {img: slide3Img, Content: slide3Content}
   ]
   
-export function Slide({img, Content}: slideObj){
+export function Slide({img}: slideObj){
   return (
     <div className="bg-cover bg-center min-w-full h-full" style={{ backgroundImage: `url(${img})` }}>
-      <Content />
     </div>
   )
 }  
 
-export default function InfiniteCarousel({className}) {
+export default function InfiniteCarousel({className}:{className:string}) {
   
   return (
     <div className={className}>  

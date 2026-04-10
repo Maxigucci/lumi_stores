@@ -1,16 +1,14 @@
 import {
   Sheet,
-  SheetClose,
   SheetContent,
   SheetDescription,
-  SheetFooter,
   SheetHeader,
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
 import {IconMenu2} from "@/components/icons";
 
-export default function HamburgerMenu({className}){
+export default function HamburgerMenu(){
   return (
     <div className="inline-flex items-center lg:hidden">
       <Sheet>
