@@ -20,7 +20,7 @@ export default function Header() {
         <HamburgerMenu />
         <img src={isDark() ? logoBlack: logoWhite} alt="lumi_logo" className="logo"/>
       </div>
-      <NavigationMenu className="hidden lg:flex text-foreground absolute left-1/2 -translate-x-1/2">
+      <NavigationMenu className="hidden md:flex text-foreground absolute left-1/2 -translate-x-1/2">
         <NavigationMenuList className="flex gap-[1.75em]">
           <NavigationMenuItem >
             <NavLink to="/french-perfumes" >Home</NavLink>

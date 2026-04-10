@@ -10,7 +10,7 @@ import {IconMenu2} from "@/components/icons";
 
 export default function HamburgerMenu(){
   return (
-    <div className="inline-flex items-center lg:hidden">
+    <div className="inline-flex items-center md:hidden">
       <Sheet>
         <SheetTrigger><IconMenu2 className="h-[2em] w-[2em] text-foreground" /></SheetTrigger>
         <SheetContent>
