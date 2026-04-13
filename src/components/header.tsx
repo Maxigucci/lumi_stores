@@ -3,15 +3,17 @@ import {
   NavigationMenuContent,
   NavigationMenuItem,
   NavigationMenuList,
+  NavigationMenuLink,
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
 import { NavLink } from "react-router-dom";
-import logoBlack from "@/assets/imgs/lumi_logo(black).png";
-import logoWhite from "@/assets/imgs/lumi_logo(white).png";
 import CartIconBox from "@/components/cart/cart_icon_box";
 import HamburgerMenu from "@/components/hamburger_menu";
 import { cn, isDark } from "@/lib/utils";
 
+//
+const logoBlack = "/imgs/lumi_logo(black).png";
+const logoWhite = "/imgs/lumi_logo(white).png"
 
 export default function Header() {
   return (
@@ -27,7 +29,11 @@ export default function Header() {
           </NavigationMenuItem>
           <NavigationMenuItem>
             <NavigationMenuTrigger>Categories</NavigationMenuTrigger>
-            <NavigationMenuContent>bbhhhh</NavigationMenuContent>
+            <NavigationMenuContent >
+              <NavigationMenuLink className="text-small">French Perfumes</NavigationMenuLink>
+              <NavigationMenuLink>Arabic Perfumes</NavigationMenuLink>
+              <NavigationMenuLink>Unboxed Perfumes</NavigationMenuLink>
+            </NavigationMenuContent>
           </NavigationMenuItem>
           <NavigationMenuItem>
             <NavLink to="/french-perfumes" >Shop</NavLink>

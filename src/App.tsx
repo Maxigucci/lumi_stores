@@ -1,6 +1,7 @@
 import {Routes, Route} from "react-router";
 import Header from "@/components/header";
 import {EmblaCarousel} from "@/components/Hero/carousel";
+import ItemsGrid from "@/components/ui/items_grid";
 
 export default function App() {
   return (
@@ -23,6 +24,8 @@ function Page(){
     <div className="max-w-[1440px] mx-auto h-full">
       <Header />
       <EmblaCarousel />
+      <ItemsGrid variant="category"/>
+      <ItemsGrid variant="product"/>
     </div>
   )
 }

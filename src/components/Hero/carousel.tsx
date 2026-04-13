@@ -2,9 +2,6 @@ import React, { useEffect, useState } from "react"
 import { cn, isDark } from "@/lib/utils";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
-import slide1Img from "@/assets/imgs/arabic_perfumes.webp";
-import slide2Img from "@/assets/imgs/hero_slide2_img.webp";
-import slide3Img from "@/assets/imgs/hero_slide3_img.webp";
 import {slide1Content, slide2Content, slide3Content} from "./slides.tsx"; //These imported slides are the content that will dynamically go into the Slide component.
 
 type reactComponent =()=> React.ReactNode;
@@ -14,11 +11,15 @@ type slideObj = {
   Content?: reactComponent;
 }
 
+const slide1Img = "/imgs/arabic_perfumes.webp";
+const slide2Img = "/imgs/hero_slide2_img.webp";
+const slide3Img = "/imgs/hero_slide3_img.webp";
+
 const slides: slideObj[] = [
     {img: slide1Img, Content: slide1Content},
     {img: slide2Img, Content: slide2Content},
     {img: slide3Img, Content: slide3Content}
-  ]
+]
   
 export function Slide({img, Content}: slideObj){
   return (
