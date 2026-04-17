@@ -49,14 +49,31 @@
     --radius-4xl: calc(var(--radius) * 2.6);
     
     /* Custom Tailwind Tokens */
-    --text-heading: clamp(1rem, 5vw, 3.75rem);
-    --text-heading--line-height: 1.3;
-    --text-base: clamp(0.875rem,4vw,2.125rem);
+    --text-heading: clamp(1rem, 6vw, 3.75rem);
+    --text-heading--line-height: 1.2;
+    --text-sub-heading: clamp(1rem, 5.5vw, 2.5rem);
+    --text-sub-heading--line-height: 1.3;
+    --text-base: clamp(0.875rem, 4vw ,1.125rem);
     --text-base--line-height: 1.2;
     --text-small: clamp(0.875rem,2vw,1.875rem);
     --text-small--line-height: 1.2;
+    
+    /* fluid typography tokens */ 
+    --text-sm: clamp(0.88rem, calc(0.857rem + 0.089vw), 0.94rem);
+    --text-sm--line-height: 1.5;
+    --text-base: clamp(1.00rem, calc(0.964rem + 0.179vw), 1.13rem);
+    --text-base--line-height: 1.5;
+    --text-lg: clamp(1.13rem, calc(1.089rem + 0.179vw), 1.25rem);
+    --text-lg--line-height: 1.43;
+    --text-xl: clamp(1.25rem, calc(1.179rem + 0.357vw), 1.50rem);
+    --text-xl--line-height: 1.4;
+    --text-2xl: clamp(1.50rem, calc(1.393rem + 0.536vw), 1.88rem);
+    --text-2xl--line-height: 1.3;
+    --text-3xl: clamp(1.88rem, calc(1.768rem + 0.536vw), 2.25rem);
+    --text-3xl--line-height: 1.2;
+    
     --spacing-icon-length: 2em;
-    --spacing-logo-height: 2.5em;
+    --spacing-logo-height: 2em;
     --spacing-xxs: 0.236em;
     --spacing-xs: 0.382em;
     --spacing-s: 0.618em;
@@ -64,11 +81,17 @@
     --spacing-l: 1.618em;
     --spacing-xl: 2.618em;
     --spacing-xxl: 4.236em;
+    --spacing-fxxs: 0.236rem;
+    --spacing-fxs: 0.382rem;
+    --spacing-fs: 0.618rem;
+    --spacing-fm: 1rem;
+    --spacing-fl: 1.618rem;
+    --spacing-fxl: 2.618rem;
+    --spacing-fxxl: 4.236rem;
 }
 
 :root, .light {
-    --text-normal: clamp(0.875rem,4vw,2.25rem);
-    
+    --text-normal: clamp(0.875rem,3vw,2.25rem);
     --background: oklch(1 0 0);
     --foreground: oklch(0.141 0.005 285.823);
     --card: oklch(1 0 0);
@@ -177,19 +200,70 @@
 }
 
 .heroHeading {
-  
-  @apply font-bold font-heading text-heading mb-xxs;
+  @apply font-bold font-heading text-2xl mb-xs;
 }
 
 .heroParagraph{
-  @apply text-base mb-m;
+  @apply text-base mb-l;
 }
 
 .heroBtn {
-  @apply w-[11ch] p-2 bg-white text-small font-medium rounded-md;
+  @apply w-[11ch] px-m py-s bg-white text-sm font-medium rounded-md;
   box-shadow: 5px 8px 10px 0 rgba(0,0,0,0.5) !important;
 }
 
 .slideContent {
-  @apply w-[60%] md:w-[50%] lg:w-[45%] box-content rounded-md bg-background/60 backdrop-blur-xs text-secondary-foreground px-[1.3em] pt-[1em] pb-[1.2em] md:pb-[2em] -translate-x-1/10 md:-translate-x-0;
+  @apply w-[60%] md:w-[50%] lg:w-[45%] box-content rounded-md bg-background/60 backdrop-blur-xs text-secondary-foreground px-[1.4em] pt-[1em] pb-[1.2em] md:pb-[2em] -translate-x-1/10 md:-translate-x-0;
+}!important
+
+.categoriesFlex {
+  display: flex;
+  flex-direction: row;
+  overflow: scroll;
+  @apply md:justify-center bg-red-600;
+  /* */
+  gap: var(--text-normal);
+  @apply px-m;
+}
+.categoryCard {
+         /* same shape */
+  display: flex;
+  justify-content: ;
+  flex-direction: column;
+  min-width: 150px;
+  max-width: 150px;
+  text-align: center;
+  @apply  rounded-sm ;
+}
+
+.categoryCard h1 {
+  @apply text-secondary-foreground text-base font-medium ;
+}
+
+.cardImage {
+  aspect-ratio: 1 / 1;       /* square images */
+  object-fit: cover;
+  @apply rounded-sm;
+}
+
+.itemsGrid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  @apply gap-l p-l;
+}
+
+.productsGrid {
+  
+}
+
+.productCard {
+  
+}
+
+.blogsGrid {
+  
+}
+
+.blogsCard {
+  
 }

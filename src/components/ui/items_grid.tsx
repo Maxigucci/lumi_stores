@@ -23,29 +23,29 @@ export default function ItemsGrid({title, variant}: {title?: string, variant: "b
   }
   
   return (
-    <div className="">
-      <div className="">{title}</div>
-      <div className="grid-cols-[repeat(auto-fit,minmax(200px,1fr))]">
-        {itemsArray.map((item, i)=>{
-          if(variant==="product"){
-            return (
-              <Dialog>
-                <DialogTrigger>
-                  <ProductCard product={item} />
-                </DialogTrigger>
-                <DialogContent>
-                  <DialogHeader>
-                  
-                  </DialogHeader>
-                </DialogContent>
-              </Dialog>
-            )
-          }else if(variant==="category"){
-            return (
-              <CategoryCard category={item} />
-            )
-          }
-        })}
+    <div className="mb-fxl">
+      <div className="text-xl tracking-wide font-bold underline decoration-amber-600 text-left md:text-center mb-fm">{title}</div>
+      <div className={(variant==="product")? "itemsGrid": "categoriesFlex"}>
+      {itemsArray.map((item, i)=>{
+        if(variant==="product"){
+          return (
+            <div className="w-full bg-amber-700">
+            <Dialog>
+              <DialogTrigger render={<ProductCard product={item} />} />
+              <DialogContent>
+                <DialogHeader>
+                  b
+                </DialogHeader>
+              </DialogContent>
+            </Dialog>
+            </div>
+          )
+        }else if(variant==="category"){
+          return (
+            <CategoryCard category={item} />
+          )
+        }
+      })}
       </div>
     </div>
   )

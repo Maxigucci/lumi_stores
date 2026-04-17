@@ -23,9 +23,9 @@ type Product = {
 
 //Data
 export const categories: ProductCategory[] =[
-  {id: 1, name: "French Perfumes", image: "/imgs/french1.webp"},
-  {id: 2, name: "Arabic Perfumes", image: "/imgs/yara.webp"},
-  {id: 3, name: "Unboxed Perfumes", image: "/imgs/unboxed (3).webp"}
+  {id: 1, name: "French", image: "/imgs/french1.webp"},
+  {id: 2, name: "Arabic", image: "/imgs/yara_lattafa.jpg"},
+  {id: 3, name: "Unboxed", image: "/imgs/TFO (3).webp"}
 ]
 
 export const blogs: Blog[] = [
@@ -67,7 +67,7 @@ export const products: Product[] = [
     price: 210000,
     description:
       "Graceful, luminous, and confidently feminine. | Fragrance Notes: Top: Ylang-ylang Heart: Damask Rose, Jasmine Sambac | Base: Warm Woods, Musk",
-    images: ["/imgs/CD (1).webp", "/imgs/CD (2).webp", "/imgs/CD (3).webp"]
+    images: ["/imgs/CD (2).webp", "/imgs/CD (1).webp", "/imgs/CD (3).webp"]
   },
   {
     name: "Dior Sauvage (Edp 100ml)",
@@ -100,7 +100,7 @@ export const products: Product[] = [
     price: 320000,
     description:
       "Deep, refined, and irresistibly fresh with a dark edge. | Fragrance Notes: Top: Bergamot, Marine Notes Heart: Geranium, Sage, Rosemary Base: Patchouli, Incense",
-    images: ["/imgs/GIO2.webp", "/imgs/GIO1.webp", "/imgs/GIO3.webp", "/imgs/GIO4.webp"]
+    images: ["/imgs/GIO3.webp", "/imgs/GIO1.webp", "/imgs/GIO2.webp", "/imgs/GIO4.webp"]
   },
   {
     name: "Giorgio Armani Acqua di Giò Absolu (Parfum 125ml)",
@@ -121,7 +121,7 @@ export const products: Product[] = [
     price: 250000,
     description:
       "Bold, magnetic and Oriental | Fragrance Notes: Top: Pink Pepper, Mandarin Heart: Lilac, Geranium, Peach Base: Amber, Patchouli",
-    images: ["/imgs/GG2.webp", "/imgs/GG1.webp", "/imgs/GG3.webp", "/imgs/GG4.webp"]
+    images: ["/imgs/GG1.webp", "/imgs/GG2.webp", "/imgs/GG3.webp", "/imgs/GG4.webp"]
   },
   {
     name: "Gucci Intense Oud",
@@ -135,7 +135,7 @@ export const products: Product[] = [
     price: 210000,
     description:
       "A groundbreaking gourmand fragrance that redefined femininity. Angel is sweet yet dark, playful yet powerful | Fragrance Notes: Top: Bergamot Heart: Praline, Red Berries Base: Patchouli, Vanilla",
-    images: ["/imgs/AM1.webp", "/imgs/AM2.webp", "/imgs/AM3.webp", "/imgs/AM4.webp"]
+    images: ["/imgs/AM4.webp", "/imgs/AM2.webp", "/imgs/AM3.webp", "/imgs/AM1.webp"]
   },
   {
     name: "Parfum de marly - Layton Royal essence (EDP)",
@@ -149,7 +149,7 @@ export const products: Product[] = [
     price: 225000,
     description:
       "For the bold romantic who leads with warmth and charm. | Fragrance Notes: Top: Rum, Bergamot Heart: Lavender, Chestnut Base: Vanilla, Cedarwood",
-    images: ["/imgs/SW2.png", "/imgs/SW4.webp", "/imgs/SW1.webp", "/imgs/SW3.webp"]
+    images: ["/imgs/SW1.webp", "/imgs/SW4.webp", "/imgs/SW2.webp", "/imgs/SW3.webp"]
   },
   {
     name: "Stronger With You – Intensely (Emporio Armani) (EDP 100ML)",
@@ -169,7 +169,7 @@ export const products: Product[] = [
     price: 750000,
     description:
       "Classic luxury. Deep indulgence. | Fragrance Notes: Top: Tobacco Leaf, Spices Heart: Tonka Bean, Vanilla, Cocoa Base: Dried Fruits, Woody Notes",
-    images: ["/imgs/TB (1).webp", "/imgs/TB (4).webp"]
+    images: ["/imgs/TB (4).webp", "/imgs/TB (1).webp"]
   },
   {
     name: "Tom Ford – Ombré Leather (Parfum) 100ml",
@@ -189,7 +189,7 @@ export const products: Product[] = [
     description:
       "Dark. Opulent. Magnetic. | Fragrance Notes: Top: Truffle, Ylang-Ylang, Blackcurrant Heart: Black Orchid, Lotus Wood Base: Incense, Vetiver, Patchouli, Vanilla, Balsam",
     images: [
-      "/imgs/ORCHID (3).webp",
+      "/imgs/ORCHID (2).webp",
       "/imgs/ORCHID (1).webp",
       "/imgs/ORCHID (4).webp"
     ]
@@ -207,8 +207,8 @@ export const products: Product[] = [
     description:
       "The Mysterious Enchantressbold, an otherworldly scent that radiates feminine power and magnetic sensuality. Fragrance Notes: Top: Jasmine Sambac Heart: Cashmeran Wood Base: White Amber",
     images: [
-      "/imgs/TM (1).webp",
       "/imgs/TM (2).webp",
+      "/imgs/TM (1).webp",
       "/imgs/TM (5).webp",
       "/imgs/TM (4).webp"
     ]
@@ -226,10 +226,8 @@ export const products: Product[] = [
     description:
       "For the driven visionary who commands attention. Fragrance Notes: Top: Bergamot, Ginger, Apple Heart: Sage, Geranium, Juniper Berries Base: Vetiver, Tonka Bean, AmberwoodBold, charismatic, confident. Perfect for Night-out, date-night. | Top Note: Cardamom Heart Note: Toffee | Base Note: Amberwood",
     images: [
-      "/imgs/YSLD (1).webp",
-      "/imgs/YSLD (1).webp",
       "/imgs/YSLD (2).webp",
-      "/imgs/YSLD (2).webp"
+      "/imgs/YSLD (1).webp"
     ]
   },
   {
@@ -237,7 +235,7 @@ export const products: Product[] = [
     price: 90000,
     description:
       "For the laid-back rebel with a vintage soul.Blue Jeans is a classic throwback with youthful energy. Fragrance Notes: Top: Bergamot, Juniper, Anise, Basil Heart: Lavender, Jasmine, Rose, Sage Base: Vanilla, Amber, Sandalwood, Cedarwood",
-    images: ["/imgs/BLUEJ (1).webp", "/imgs/BLUEJ (2).webp", "/imgs/BLUEJ (1).webp"]
+    images: ["/imgs/BLUEJ (2).webp", "/imgs/BLUEJ (1).webp", "/imgs/BLUEJ (1).webp"]
   },
   {
     name: "YSL Libre Eau de Parfum 90ml",
@@ -251,14 +249,14 @@ export const products: Product[] = [
     price: 210000,
     description:
       "MYSLF is a celebration of individuality, a clean, floral woody fragrance that evolves with you. Fragrance Notes: Top: Calabrian Bergamot Heart: Tunisian Orange Blossom Base: Ambrofix™, Patchouli",
-    images: ["/imgs/myself.webp", "/imgs/myself2.webp", "/imgs/myself3.webp"]
+    images: ["/imgs/myself3.webp", "/imgs/myself2.webp", "/imgs/myself.webp"]
   },
   {
     name: "Versace Eros (EDP)",
     price: 150000,
     description:
       "Eros is seductive and bold, inspired by Greek mythology’s god of love. It’s the perfect balance of freshness and sensuality. For the passionate man born to conquer. Fragrance Notes: Top: Mint, Green Apple, Lemon Heart: Tonka Bean, Geranium, Ambroxan Base: Vanilla, Vetiver, Oakmoss, Cedarwood",
-    images: ["/imgs/VE.png", "/imgs/VE.webp"]
+    images: ["/imgs/VE.webp", "/imgs/VE.png"]
   },
   {
     name: "Viktor&Rolf Spicebomb Extreme EDP 90ml",
@@ -356,7 +354,7 @@ export const products: Product[] = [
     price: 260000,
     description:
       "Dark elegance meets white florals in this daring composition. L’Interdit is bold, sensual, and utterly addictive. Top Notes: Pear, Bergamot Heart Notes: Tuberose, Orange Blossom, Jasmine Base Notes: Patchouli, Vetiver, Vanilla",
-    images: ["/imgs/LAbsolu1.webp", "/imgs/LAbsolu.webp"]
+    images: ["/imgs/LAbsolu.webp", "/imgs/LAbsolu1.webp"]
   },
   {
     name: "Si – Giorgio Armani Passion | 100ml | EDP",
@@ -412,7 +410,7 @@ export const products: Product[] = [
     price: 50000,
     description:
       "Smooth and warm with a hint of mystery. 9pm blends spices and amber for a captivating evening scent. Top Notes: Bergamot, Lavender Heart Notes: Cinnamon, Rose Base Notes: Amber, Musk, Vanilla",
-    images: ["/imgs/9pm 1.webp", "/imgs/9pm.webp"]
+    images: ["/imgs/9PM.webp", "/imgs/9pm 1.webp"]
   },
   {
     name: "Nebras Lattafa | 100ml | EDP",
@@ -485,7 +483,7 @@ export const products: Product[] = [
     price: 160000,
     description:
       "Dark and Addictive - Top: Lemon • Pineapple • Bergamot Heart: Birch • Jasmine • Rose Base: Musk • Ambergris • Vanilla Make a statement",
-    images: ["/imgs/blu de chanel unboxed (1).webp"]
+    images: ["/imgs/blu de channel unboxed (1).webp"]
   },
   {
     name: "Tomford Ombré leather Unboxed",

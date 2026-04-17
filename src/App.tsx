@@ -3,13 +3,15 @@ import Header from "@/components/header";
 import {EmblaCarousel} from "@/components/Hero/carousel";
 import ItemsGrid from "@/components/ui/items_grid";
 
+console.log(window.innerWidth)
+
 export default function App() {
   return (
     <div className="h-full">
-    <Page />
+    
     
     <Routes>
-      <Route path="/" element={<h1>Home</h1>} />
+      <Route path="/" element={<Page />} />
       <Route path="/french-perfumes" element={<h1>french perfume</h1>} />
       <Route path="/arabic-perfumes" element={<h1>arabic perfume</h1>} />
       <Route path="/unboxed-perfumes" element={<h1>unboxed perfume</h1>} />
@@ -21,11 +23,11 @@ export default function App() {
 
 function Page(){
   return(
-    <div className="max-w-[1440px] mx-auto h-full">
+    <div className="max-w-[1440px] mx-auto h-full relative">
       <Header />
       <EmblaCarousel />
-      <ItemsGrid variant="category"/>
-      <ItemsGrid variant="product"/>
+      <ItemsGrid title="Shop by Category" variant="category"/>
+      <ItemsGrid title="New Arrivals" variant="product"/>
     </div>
   )
 }

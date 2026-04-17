@@ -12,7 +12,7 @@ export default function HamburgerMenu(){
   return (
     <div className="inline-flex items-center md:hidden">
       <Sheet>
-        <SheetTrigger><IconMenu2 className="h-[2em] w-[2em] text-foreground" /></SheetTrigger>
+        <SheetTrigger><IconMenu2 className="h-l w-l text-foreground" /></SheetTrigger>
         <SheetContent>
           <SheetHeader>
             <SheetTitle>Are you absolutely sure?</SheetTitle>
