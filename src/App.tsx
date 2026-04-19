@@ -2,6 +2,7 @@ import {Routes, Route} from "react-router";
 import Header from "@/components/header";
 import {EmblaCarousel} from "@/components/Hero/carousel";
 import ItemsGrid from "@/components/ui/items_grid";
+import Footer from "@/components/footer"
 
 console.log(window.innerWidth)
 
@@ -26,8 +27,9 @@ function Page(){
     <div className="max-w-[1440px] mx-auto h-full relative">
       <Header />
       <EmblaCarousel />
-      <ItemsGrid title="Shop by Category" variant="category"/>
+      <ItemsGrid title="Shop by Category" variant="category" className="mb-6.5"/>
       <ItemsGrid title="New Arrivals" variant="product"/>
+      <Footer />
     </div>
   )
 }

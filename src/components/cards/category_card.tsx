@@ -1,6 +1,6 @@
 import type {ProductCategory} from "@/data/database.ts";
 
-export default function CategoryCard({category}: ProductCategory){
+export default function CategoryCard({category}: {category: ProductCategory}){
   return (
     <div className="categoryCard">
       <img src={category.image} alt={`${category.name} image`} className="cardImage"/>

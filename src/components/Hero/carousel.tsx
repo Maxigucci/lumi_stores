@@ -43,7 +43,7 @@ export function EmblaCarousel() {
   }, [emblaApi])
 
   return (
-    <div className={cn("embla relative", "w-full h-[60%] md:h-[80%] lg:h-[90%] min-h-[43vw] max-h-[700px] mb-fxxl")}>
+    <div className={cn("embla relative", "w-full h-[60%] md:h-[80%] lg:h-[90%] min-h-[43vw] max-h-[700px] mb-10.75")}>
       <div className="embla__viewport h-full" ref={emblaRef}>
         <div className="embla__container h-full">
           {slides.map((slide, i)=>(
@@ -51,9 +51,9 @@ export function EmblaCarousel() {
           ))}
         </div>
       </div>
-      <div className="absolute bottom-m md:bottom-l left-1/2 -translate-x-1/2 flex gap-[0.75em]">
+      <div className="absolute bottom-m md:bottom-l left-1/2 -translate-x-1/2 flex gap-2">
         {slides.map((_,i) => (
-          <button className={cn("w-6 h-1 rounded-full", i === selectedIndex ? "bg-muted-foreground": "bg-muted")} ></button>
+          <button className={cn("w-2 h-2 rounded-full border border-secondary", i === selectedIndex ? "bg-secondary-foreground": "bg-muted")} ></button>
           
         ))}
       </div>

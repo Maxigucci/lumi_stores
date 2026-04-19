@@ -59,7 +59,7 @@
     --text-small--line-height: 1.2;
     
     /* fluid typography tokens */ 
-    --text-sm: clamp(0.88rem, calc(0.857rem + 0.089vw), 0.94rem);
+    --text-sm: clamp(0.94rem, calc(0.920rem + 0.089vw), 1.00rem);;
     --text-sm--line-height: 1.5;
     --text-base: clamp(1.00rem, calc(0.964rem + 0.179vw), 1.13rem);
     --text-base--line-height: 1.5;
@@ -74,24 +74,18 @@
     
     --spacing-icon-length: 2em;
     --spacing-logo-height: 2em;
+    
+    /* inset/relative spacing units */
     --spacing-xxs: 0.236em;
     --spacing-xs: 0.382em;
     --spacing-s: 0.618em;
     --spacing-m: 1em;
     --spacing-l: 1.618em;
     --spacing-xl: 2.618em;
-    --spacing-xxl: 4.236em;
-    --spacing-fxxs: 0.236rem;
-    --spacing-fxs: 0.382rem;
-    --spacing-fs: 0.618rem;
-    --spacing-fm: 1rem;
-    --spacing-fl: 1.618rem;
-    --spacing-fxl: 2.618rem;
-    --spacing-fxxl: 4.236rem;
+    --spacing-xx: 4.236em;
 }
 
 :root, .light {
-    --text-normal: clamp(0.875rem,3vw,2.25rem);
     --background: oklch(1 0 0);
     --foreground: oklch(0.141 0.005 285.823);
     --card: oklch(1 0 0);
@@ -124,6 +118,10 @@
     --sidebar-accent-foreground: oklch(0.21 0.006 285.885);
     --sidebar-border: oklch(0.92 0.004 286.32);
     --sidebar-ring: oklch(0.705 0.015 286.067);
+    
+    /* custom variables */
+    --text-normal: clamp(0.875rem,3vw,2.25rem);
+    --productCardMinWidth: clamp(150px, calc(118.571px + 9.821vw), 260px);
 }
 
 .dark {
@@ -173,7 +171,7 @@
 }
 
 .logo {
-  @apply h-logo-height;
+  @apply h-9;
 }
 
 .headerIcon {
@@ -213,18 +211,17 @@
 }
 
 .slideContent {
-  @apply w-[60%] md:w-[50%] lg:w-[45%] box-content rounded-md bg-background/60 backdrop-blur-xs text-secondary-foreground px-[1.4em] pt-[1em] pb-[1.2em] md:pb-[2em] -translate-x-1/10 md:-translate-x-0;
-}!important
+  @apply w-[60%] md:w-[50%] lg:w-[45ch]  box-content rounded-md bg-background/60 backdrop-blur-xs text-secondary-foreground px-[1.4em] pt-[1em] pb-[1.2em] md:pb-[2em] -translate-x-1/10 md:-translate-x-0;
+}
 
-.categoriesFlex {
+.categoriesFlex{
   display: flex;
   flex-direction: row;
   overflow: scroll;
-  @apply md:justify-center bg-red-600;
-  /* */
   gap: var(--text-normal);
-  @apply px-m;
+  @apply md:justify-center px-m;
 }
+
 .categoryCard {
          /* same shape */
   display: flex;
@@ -248,12 +245,12 @@
 
 .itemsGrid{
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  @apply gap-l p-l;
+  grid-template-columns: repeat(auto-fit, minmax(var(--productCardMinWidth), 1fr));
+  @apply gap-s px-m;
 }
 
 .productsGrid {
-  
+  background: red;
 }
 
 .productCard {

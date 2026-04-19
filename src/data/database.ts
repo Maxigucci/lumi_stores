@@ -1,11 +1,11 @@
 //Types
-type ProductCategory = {
+export type ProductCategory = {
   id: number;
   name: string;
   image: string;
 }
 
-type Blog = {
+export type Blog = {
   id: number;
   title: string;
   description: string;
@@ -13,7 +13,7 @@ type Blog = {
   bodyLink: string;
 }
 
-type Product = {
+export type Product = {
   name: string;
   price: number;
   images: string[];
