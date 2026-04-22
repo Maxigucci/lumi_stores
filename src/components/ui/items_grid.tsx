@@ -22,7 +22,7 @@ export default function ItemsGrid({title, variant, className}: {title?: string, 
   
   return (
     <div className={className}>
-      <div className="text-xl tracking-wide font-bold underline decoration-amber-600 text-left md:text-center mb-4">{title}</div>
+      <div className="text-xl tracking-wide font-bold underline decoration-amber-600 text-center mb-4">{title}</div>
       <div className={(variant==="product")? "itemsGrid":"categoriesFlex"}>
       {itemsArray.map((item)=>{
         if(variant==="product"){

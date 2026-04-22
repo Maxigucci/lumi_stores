@@ -5,7 +5,7 @@ import { cn, isDark } from "@/lib/utils";
 
 //
 const logoBlack = "/imgs/lumi_logo(black).png";
-const logoWhite = "/imgs/lumi_logo(white).png"
+const logoWhite = "/imgs/lumi_logo(white).png";
 
 export default function Header() {
   return (
@@ -14,7 +14,7 @@ export default function Header() {
         <HamburgerMenu />
         <img src={isDark() ? logoWhite: logoBlack} alt="lumi_logo" className="logo"/>
       </div>
-      <Nav />
+      <Nav className="hidden md:flex absolute left-1/2 -translate-x-1/2"/>
       <CartIconBox className="bg-accent text-foreground flex p-1"/>
     </header>
   )

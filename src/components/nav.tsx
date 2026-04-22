@@ -17,8 +17,8 @@ import { IconChevronDown } from "@tabler/icons-react"
 
 export default function Nav({className, variant="row"}:{className?:string, variant?:"row"|"column"}){
   return (
-    <NavigationMenu className={cn("text-foreground", (variant==="row")?"hidden md:flex absolute left-1/2 -translate-x-1/2":"")}>
-      <NavigationMenuList className={cn("flex gap-[1.75em]", (variant==="column")?"flex-col":"", className)}>
+    <NavigationMenu className={className}>
+      <NavigationMenuList className={cn("flex", (variant==="column")?"flex-col gap-m":"gap-[1.75em]", className)}>
         <NavigationMenuItem >
           <NavLink to="/french-perfumes" >Home</NavLink>
         </NavigationMenuItem>
@@ -37,7 +37,7 @@ export default function Nav({className, variant="row"}:{className?:string, varia
               <Collapsible>
                 <CollapsibleTrigger render={<button className="w-full group">Categories
             <IconChevronDown className="ml-auto inline group-data-[panel-open]:rotate-180 transition-transform duration-300" /></button>} />
-                <CollapsibleContent >
+                <CollapsibleContent className={cn("text-sm text-muted-foreground gap-s mt-s", (variant==="column")?"flex flex-col items-center":"")} >
                   <NavigationMenuLink>French Perfumes</NavigationMenuLink>
                   <NavigationMenuLink>Arabic Perfumes</NavigationMenuLink>
                   <NavigationMenuLink>Unboxed Perfumes</NavigationMenuLink>
