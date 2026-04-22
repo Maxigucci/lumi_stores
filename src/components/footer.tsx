@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import Nav from "@/components/nav";
-const logoBlack = "/imgs/lumi_logo(black).png";
 const logoWhite = "/imgs/lumi_logo(white).png";
 import { IconBrandInstagram } from "@tabler/icons-react";
 
