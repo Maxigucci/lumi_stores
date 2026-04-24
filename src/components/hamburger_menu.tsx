@@ -1,11 +1,12 @@
 import {
   Sheet,
   SheetContent,
-  SheetDescription,
   SheetHeader,
-  SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
+import CartIconBox from "@/components/cart/cart_icon_box";
+import Nav from "@/components/nav";
+import { IconBrandInstagram } from "@tabler/icons-react";
 import {IconMenu2} from "@/components/icons";
 
 export default function HamburgerMenu(){
@@ -14,10 +15,11 @@ export default function HamburgerMenu(){
       <Sheet>
         <SheetTrigger><IconMenu2 className="h-l w-l text-foreground" /></SheetTrigger>
         <SheetContent>
-          <SheetHeader>
-            <SheetTitle>Are you absolutely sure?</SheetTitle>
-            <SheetDescription>This action cannot be undone.</SheetDescription>
-          </SheetHeader>
+          <SheetHeader><CartIconBox className="bg-accent text-foreground flex p-1 w-fit"/></SheetHeader>
+          <div className="w-full">
+            <Nav variant="column" className="mb-s w-full items-start divide-y-2 border-y-2 [&>*]:p-m [&>*]:w-full" collapseCenter={false}/>
+            <div className="flex justify-center"><IconBrandInstagram className="h-10 w-10"/></div>
+          </div>
         </SheetContent>
       </Sheet>
     </div>

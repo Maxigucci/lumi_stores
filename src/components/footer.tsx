@@ -15,7 +15,7 @@ export default function Footer({className}: {className?: string}){
     <div className={className}>
       <div className="flex flex-col items-center max-w-[40ch]">
         <img src={logoWhite} alt="lumi logo" className="logo mx-auto mb-l"/>
-        <Nav variant={isAboveMd?"row":"column"} className="text-base mb-s"/>
+        <Nav variant={isAboveMd?"row":"column"} className="text-base mb-s gap-m" collapseCenter={true}/>
         <div className="flex justify-center mb-m"><IconBrandInstagram className="h-10 w-10"/></div>
         <div className="text-muted-foreground text-center text-sm [word-spacing:0.1em]">Copyright © 2026 lumistores.ng • Designed and Developed by <a href="#">Maxigucci</a></div>
       </div>
