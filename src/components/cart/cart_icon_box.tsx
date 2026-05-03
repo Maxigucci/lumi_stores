@@ -10,10 +10,14 @@ type prop = {
 export default function CartIconBox({color, className
 }: prop){
   const {cartItems} = useCart();
+  let numOfItemsInCart = 0;
+  cartItems.forEach(item=>{
+    numOfItemsInCart+=item.quantity;
+  });
   return (
     <div className={className}>
     <IconShoppingCart className="h-l w-l" color={color}/>
-    <span className="cartItemsCounter">{cartItems.length}</span>
+    <span className="cartItemsCounter">{numOfItemsInCart}</span>
     </div>
   )
 }

@@ -1,5 +1,7 @@
 import React,{useState, useContext, createContext} from "react";
+import {toast} from "sonner";
 import type {Product} from "@/data/database.ts";
+import { IconCircleCheck, IconCircleCheckFilled } from "@tabler/icons-react";
 type CartItem = {product:Product, quantity:number};
 type CartContextType = {
   cartItems: CartItem[];
@@ -19,6 +21,10 @@ export function CartProvider({children}:{children:React.ReactNode}){
         return [...prev, {product,quantity}]
       }
     })
+    toast.success("Added to cart", {
+  icon: <IconCircleCheck size={30} className="text-green-500" />,
+  className: "!bg-secondary",
+});
   }
   function removeFromCart(product:Product){
     return product;

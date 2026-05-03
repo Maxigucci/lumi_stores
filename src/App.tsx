@@ -3,10 +3,16 @@ import {CartProvider} from "@/components/cart/cart_provider"
 import Header from "@/components/header";
 import {EmblaCarousel} from "@/components/Hero/carousel";
 import ItemsGrid from "@/components/ui/items_grid";
+import {Toaster} from "@/components/ui/sonner"
 import Footer from "@/components/footer";
+import ProductPage from "@/product_page";
+import Page404 from "@/404";
+
+import {toast} from "sonner"
 
 
 export default function App() {
+  
   return (
     <CartProvider >
       <div className="h-full">
@@ -16,7 +22,14 @@ export default function App() {
           <Route path="/arabic-perfumes" element={<h1>arabic perfume</h1>} />
           <Route path="/unboxed-perfumes" element={<h1>unboxed perfume</h1>} />
           <Route path="/blog" element={<h1>Blog</h1>} />
+          <Route path="/product/:name" element={<ProductPage/>} />
+          <Route path="/404" element={<Page404/>} />
         </Routes>
+        <Toaster position="top-center" toastOptions={{
+          classNames: {
+            title: "text-base ml-m",
+          },
+        }}/>
       </div>
     </CartProvider>
   )

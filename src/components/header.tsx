@@ -7,9 +7,9 @@ import { cn, isDark } from "@/lib/utils";
 const logoBlack = "/imgs/lumi_logo(black).png";
 const logoWhite = "/imgs/lumi_logo(white).png";
 
-export default function Header() {
+export default function Header({className}:{className:string}) {
   return (
-    <header className= {cn(isDark() ? "light": "light", " text-base bg-secondary/95 backdrop-blur-xs flex items-center justify-between px-s py-xs fixed w-full z-50  top-0")}>
+    <header className= {cn(isDark() ? "light": "light", " text-base bg-secondary/95 backdrop-blur-xs flex items-center justify-between px-s py-xs fixed w-full z-50  top-0",className)}>
       <div className="flex gap-2 items-center" >
         <HamburgerMenu />
         <img src={isDark() ? logoWhite: logoBlack} alt="lumi_logo" className="logo"/>
