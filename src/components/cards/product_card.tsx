@@ -8,10 +8,11 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import {useCart} from "@/components/cart/cart_provider";
+import Counter from "@/components/counter";
 
 export default function ProductCard({product}: { product: Product }){
-  const {addToCart} = useCart();
-  const [productQty] = useState<number>(1);
+  const {cartItems,addToCart} = useCart();
+  const existingItem = cartItems.find(item => item.product.name === product.name)
   const navigate = useNavigate();
   
   const handleClick=()=>{
@@ -26,8 +27,10 @@ export default function ProductCard({product}: { product: Product }){
       <div className="flex-1 flex flex-col text-sm px-s">
         <div className=" font-bold mt-m mb-xxs">{product.name}</div>
         <div className="text-muted-foreground mb-auto">{`\u20A6${product.price.toLocaleString()}`}</div>
-        <div className="flex justify-center">
-          <button onClick={(e)=>{e.stopPropagation(); addToCart(product,productQty)}} className="w-fit bg-secondary-foreground text-secondary mt-m mb-m px-s py-xs rounded-sm">Add to Cart</button>
+        <div className="flex justify-center" onClick={e => e.stopPropagation()}>
+          {(existingItem)? <Counter cartItem={existingItem}/>: 
+            <button onClick={e=>{e.stopPropagation(); addToCart(product, 1)}} className="w-fit bg-secondary-foreground text-secondary mt-m mb-m px-s py-xs rounded-sm">Add to Cart</button>
+          }
         </div>
       </div>
     </div>

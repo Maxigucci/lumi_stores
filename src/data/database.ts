@@ -21,6 +21,11 @@ export type Product = {
   category?: number;
 }
 
+export type CartItem = {
+  product: Product;
+  quantity: number;
+}
+
 //Data
 export const categories: ProductCategory[] =[
   {id: 1, name: "French", image: "/imgs/french1.webp"},

@@ -25,7 +25,7 @@ export default function App() {
           <Route path="/product/:name" element={<ProductPage/>} />
           <Route path="/404" element={<Page404/>} />
         </Routes>
-        <Toaster position="top-center" toastOptions={{
+        <Toaster duration={1300} position="top-center" toastOptions={{
           classNames: {
             title: "text-base ml-m",
           },

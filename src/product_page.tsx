@@ -1,15 +1,21 @@
-import {useEffect} from "react";
+import {useState, useEffect} from "react";
 import {useParams} from "react-router-dom";
+import {useCart} from "@/components/cart/cart_provider";
 import { Navigate } from "react-router-dom";
-import type {Product} from "@/data/database.ts";
+import type {Product,CartItem} from "@/data/database.ts";
 import {products} from "@/data/database.ts";
 import Header from "@/components/header";
 import Footer from "@/components/footer";
-import ProductCarousel from "@/components/product_carousel.tsx"
+import ProductCarousel from "@/components/product_carousel.tsx";
+import Counter from "@/components/counter";
+import { IconPlus, IconMinus } from "@tabler/icons-react";
 
 export default function ProductPage(){
   const {name} = useParams();
-  const product: Product = products.find(item=>item.name===name);
+  const product:Product = products.find(item=>item.name===name);
+  const {cartItems,getCartItem,addToCart} = useCart();
+  const existingItem:CartItem = cartItems.find(item => item.product.name === product.name);
+  const quantity:number = existingItem?.quantity ?? 1;
   
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -22,19 +28,17 @@ export default function ProductPage(){
       <>
       <Header className="static"/>
       <div className="flex min-h-[90vh] p-m">
-        <div className="flex flex-col md:grid md:grid-cols-2 max-w-[600px] md:max-w-[1440px] bg-secondary m-auto">
+        <div className="flex flex-col md:grid md:grid-cols-[4fr_3fr] gap-5 max-w-[600px] md:max-w-[1024px] bg-secondary m-auto px-5 py-4">
           <ProductCarousel images={product.images}/>
           <div>
-            <div className="">{product.name}</div>
-            <div className="">{product.price}</div>
-            <div className="">Description</div>
-            <div className="">{product.description}</div>
-            <div className="">
-              <button className=""></button>
-              <input type="" />
-              <button className=""></button>
-            </div>
-            <button>Add to Cart</button>
+            <div className="text-xl mb-1">{product.name}</div>
+            <div className="text-lg mb-1 text-muted-foreground">{`\u20A6${product.price.toLocaleString()}`}</div>
+            <hr className="border-t-2 mb-4" />
+            <div className="font-bold mb-1">Description</div>
+            <div className="mb-4">{product.description}</div>
+            
+            {(existingItem)? <Counter cartItem={existingItem} />: 
+            <button className="text-lg w-full text-center bg-amber-700 p-2 text-secondary font-medium rounded-sm" onClick={() => addToCart(product,1)}>Add to Cart</button>}
           </div>
         </div>
       </div>

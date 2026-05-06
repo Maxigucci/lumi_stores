@@ -12,26 +12,26 @@ const CartContext = createContext<CartContextType | null>(null);
 
 export function CartProvider({children}:{children:React.ReactNode}){
   const [cartItems, setCartItems] = useState<CartItem[]>([]);
-  function addToCart(product:Product, quantity:number){
-    setCartItems(prev => {
-      let existingItem = prev.find(item=>item.product.name===product.name);
-      if(existingItem){
-        return prev.map(item=>(item.product.name===product.name)?{...item,quantity:item.quantity+1}:item)
-      }else{
-        return [...prev, {product,quantity}]
-      }
-    })
-    toast.success("Added to cart", {
-  icon: <IconCircleCheck size={30} className="text-green-500" />,
-  className: "!bg-secondary",
-});
+  function getCartItem(product: Product) {
+    return cartItems.find(item => item.product.name === product.name)
   }
+  function addToCart(product:Product, quantity:number){
+    setCartItems(prev => [...prev, {product, quantity}])
+    toast.success("Added to cart", {
+      icon: <IconCircleCheck size={30} className="text-green-500" />, className: "!bg-secondary",
+    });
+  }
+  function updateCart(product:Product, quantity:number){
+    setCartItems(prev => prev.map(item =>item.product.name === product.name?{ ...item, quantity }: item))
+  }
+  
   function removeFromCart(product:Product){
     return product;
   }
   
+  
   return (
-    <CartContext.Provider value={{cartItems, addToCart, removeFromCart}}>
+    <CartContext.Provider value={{cartItems,getCartItem,addToCart,updateCart, removeFromCart}}>
       {children}
     </CartContext.Provider>
   )
