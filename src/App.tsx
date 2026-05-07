@@ -8,8 +8,6 @@ import Footer from "@/components/footer";
 import ProductPage from "@/product_page";
 import Page404 from "@/404";
 
-import {toast} from "sonner"
-
 
 export default function App() {
   

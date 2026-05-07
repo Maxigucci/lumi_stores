@@ -1,11 +1,13 @@
 import React,{useState, useContext, createContext} from "react";
 import {toast} from "sonner";
 import type {Product} from "@/data/database.ts";
-import { IconCircleCheck, IconCircleCheckFilled } from "@tabler/icons-react";
+import { IconCircleCheck } from "@tabler/icons-react";
 type CartItem = {product:Product, quantity:number};
 type CartContextType = {
   cartItems: CartItem[];
+  getCartItem: (product: Product) => void;
   addToCart: (product: Product, quantity: number) => void;
+  updateCart: (product: Product, quantity: number) => void;
   removeFromCart: (product: Product) => void;
 };
 const CartContext = createContext<CartContextType | null>(null);
@@ -26,7 +28,7 @@ export function CartProvider({children}:{children:React.ReactNode}){
   }
   
   function removeFromCart(product:Product){
-    return product;
+    setCartItems(prev => prev.filter(item => item.product.name !== product.name));
   }
   
   

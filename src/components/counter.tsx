@@ -1,18 +1,23 @@
 import {useState} from "react";
 import {useCart} from "@/components/cart/cart_provider";
-import type {Product,CartItem} from "@/data/database.ts";
-import { IconPlus, IconMinus } from "@tabler/icons-react";
+import {cn} from "@/lib/utils";
+import type {CartItem} from "@/data/database.ts";
+import { IconPlus, IconMinus, IconX } from "@tabler/icons-react";
 
-export default function Counter({cartItem,variant}:{cartItem:CartItem,variant:"card"|"page"|"cart"}){
+export default function Counter({cartItem,variant}:{cartItem:CartItem,variant?:"inCard"|"inPage"|"inCart"}){
   
   const [inputIsEmpty, setInputIsEmpty] = useState<boolean>(false);
-  const {cartItems,getCartItem,updateCart,removeFromCart} = useCart();
+  const {updateCart,removeFromCart} = useCart();
   
   return (
     
-    <div className="mb-3 flex align-center gap-2">
-      <button className=""><IconMinus size={18}  /></button>
-      <input type="text" inputMode="numeric" className="w-[4ch] bg-amber-600/20 text-center px-2" value={inputIsEmpty?"":cartItem.quantity} onChange={e => {
+    <div className={cn("w-full mt-m mb-m flex align-center justify-center border-2 border-amber-600 rounded-full",variant==="inPage"?"rounded-sm":"")}>
+      <div className={cn("grid grid-cols-[3fr_4fr_3fr] ",variant==="inPage"?"grid-cols-[2fr_6fr_2fr] text-2xl w-full":"" )}>
+      {cartItem.quantity===1?
+        <button className="flex justify-center items-center" onClick={()=>removeFromCart(cartItem.product)}><IconX className="size-2xl text-red-600"  /></button> :
+        <button className="flex justify-center items-center" onClick={() => {if (cartItem.quantity>1) updateCart(cartItem.product, cartItem.quantity-1)} }><IconMinus className="size-2xl"  /></button>
+      }
+      <input type="text" inputMode="numeric" className={cn("min-w-0 bg-amber-600/20 text-center px-2", variant==="inPage"?"":"")} value={inputIsEmpty?"":cartItem.quantity} onChange={e => {
         const val = e.target.value.replace(/[^0-9]/g, "");
         if(val==="0"){
           setInputIsEmpty(true);
@@ -23,13 +28,14 @@ export default function Counter({cartItem,variant}:{cartItem:CartItem,variant:"c
           setInputIsEmpty(false)
           if (val.length<4) updateCart(cartItem.product,parseInt(val))
         }
-      }} onBlur={e=>{
+      }} onBlur={()=>{
         if(inputIsEmpty){
           setInputIsEmpty(false);
           updateCart(cartItem.product, 1);
         }
       }}/>
-      <button className=""><IconPlus size={18}  /></button>
+      <button className="flex justify-center items-center" onClick={()=>updateCart(cartItem.product, cartItem.quantity+1)}><IconPlus className="size-2xl"  /></button>
+      </div>
     </div>
   )
 }

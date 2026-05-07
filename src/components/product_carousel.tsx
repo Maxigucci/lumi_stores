@@ -1,6 +1,5 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import useEmblaCarousel from "embla-carousel-react";
-import type {Product} from "@/data/database.ts";
 import { cn } from "@/lib/utils";
 import {IconChevronLeft, IconChevronRight} from "@tabler/icons-react";
 

@@ -1,12 +1,5 @@
-import {useState} from "react";
 import {useNavigate} from "react-router-dom";
 import type {Product} from "@/data/database.ts";
-import {
-  Dialog,
-  DialogContent,
-  DialogHeader,
-  DialogTrigger,
-} from "@/components/ui/dialog";
 import {useCart} from "@/components/cart/cart_provider";
 import Counter from "@/components/counter";
 

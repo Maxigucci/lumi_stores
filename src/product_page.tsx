@@ -1,4 +1,4 @@
-import {useState, useEffect} from "react";
+import {useEffect} from "react";
 import {useParams} from "react-router-dom";
 import {useCart} from "@/components/cart/cart_provider";
 import { Navigate } from "react-router-dom";
@@ -8,14 +8,12 @@ import Header from "@/components/header";
 import Footer from "@/components/footer";
 import ProductCarousel from "@/components/product_carousel.tsx";
 import Counter from "@/components/counter";
-import { IconPlus, IconMinus } from "@tabler/icons-react";
 
 export default function ProductPage(){
   const {name} = useParams();
-  const product:Product = products.find(item=>item.name===name);
-  const {cartItems,getCartItem,addToCart} = useCart();
-  const existingItem:CartItem = cartItems.find(item => item.product.name === product.name);
-  const quantity:number = existingItem?.quantity ?? 1;
+  const product:Product|undefined = products.find(item=>item.name===name);
+  const {cartItems,addToCart} = useCart();
+  const existingItem:CartItem|undefined = cartItems.find(item => item.product.name === product?.name);
   
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -35,9 +33,9 @@ export default function ProductPage(){
             <div className="text-lg mb-1 text-muted-foreground">{`\u20A6${product.price.toLocaleString()}`}</div>
             <hr className="border-t-2 mb-4" />
             <div className="font-bold mb-1">Description</div>
-            <div className="mb-4">{product.description}</div>
+            <div className="mb-10">{product.description}</div>
             
-            {(existingItem)? <Counter cartItem={existingItem} />: 
+            {(existingItem)? <Counter cartItem={existingItem} variant="inPage" />: 
             <button className="text-lg w-full text-center bg-amber-700 p-2 text-secondary font-medium rounded-sm" onClick={() => addToCart(product,1)}>Add to Cart</button>}
           </div>
         </div>
