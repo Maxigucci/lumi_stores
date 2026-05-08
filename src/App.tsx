@@ -7,6 +7,7 @@ import {Toaster} from "@/components/ui/sonner"
 import Footer from "@/components/footer";
 import ProductPage from "@/product_page";
 import Page404 from "@/404";
+import CartPage from "@/cart_page";
 
 
 export default function App() {
@@ -22,8 +23,9 @@ export default function App() {
           <Route path="/blog" element={<h1>Blog</h1>} />
           <Route path="/product/:name" element={<ProductPage/>} />
           <Route path="/404" element={<Page404/>} />
+          <Route path="/cart" element={<CartPage/>} />
         </Routes>
-        <Toaster duration={1300} position="top-center" toastOptions={{
+        <Toaster duration={1300} position="bottom-center" toastOptions={{
           classNames: {
             title: "text-base ml-m",
           },

@@ -108,13 +108,6 @@ export const products: Product[] = [
     images: ["/imgs/GIO3.webp", "/imgs/GIO1.webp", "/imgs/GIO2.webp", "/imgs/GIO4.webp"]
   },
   {
-    name: "Giorgio Armani Acqua di Giò Absolu (Parfum 125ml)",
-    price: 315000,
-    description:
-      "Sensual, modern, and effortlessly sophisticated. | Fragrance Notes: Top: Bergamot, Grapefruit, Sea Notes Heart: Lavender, Geranium, Rosemary Base: Tonka Bean, Patchouli, Woody Notes",
-    images: ["/imgs/GIOA1.webp", "/imgs/GIOA2.webp", "/imgs/CD (3).webp"]
-  },
-  {
     name: "Gucci Bloom (Edp) 100ml",
     price: 200000,
     description:

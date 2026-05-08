@@ -1,3 +1,4 @@
+import {useNavigate} from "react-router-dom";
 import { IconShoppingCart} from "@/components/icons";
 import {useCart} from "@/components/cart/cart_provider";
 
@@ -14,8 +15,14 @@ export default function CartIconBox({color, className
   cartItems.forEach(item=>{
     numOfItemsInCart+=item.quantity;
   });
+  
+  const navigate = useNavigate();
+  const handleClick=()=>{
+    navigate("/cart");
+  }
+  
   return (
-    <div className={className}>
+    <div className={className} onClick={handleClick}>
     <IconShoppingCart className="h-l w-l" color={color}/>
     <span className="cartItemsCounter">{numOfItemsInCart}</span>
     </div>

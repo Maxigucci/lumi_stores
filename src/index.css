@@ -74,6 +74,7 @@
     
     --spacing-icon-length: 2em;
     --spacing-logo-height: 2em;
+    --spacing-grid: clamp(10px, calc(4.182px + 1.818vw), 26px);
     
     /* inset/relative spacing units */
     --spacing-xxs: 0.236em;
@@ -246,7 +247,7 @@
 .itemsGrid{
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(var(--productCardMinWidth), 1fr));
-  @apply gap-s px-m;
+  @apply gap-grid px-m;
 }
 
 .productsGrid {

@@ -4,14 +4,14 @@ import {cn} from "@/lib/utils";
 import type {CartItem} from "@/data/database.ts";
 import { IconPlus, IconMinus, IconX } from "@tabler/icons-react";
 
-export default function Counter({cartItem,variant}:{cartItem:CartItem,variant?:"inCard"|"inPage"|"inCart"}){
+export default function Counter({cartItem,variant,className}:{cartItem:CartItem,variant?:"inCard"|"inPage"|"inCart",className?:string}){
   
   const [inputIsEmpty, setInputIsEmpty] = useState<boolean>(false);
   const {updateCart,removeFromCart} = useCart();
   
   return (
     
-    <div className={cn("w-full mt-m mb-m flex align-center justify-center border-2 border-amber-600 rounded-full",variant==="inPage"?"rounded-sm":"")}>
+    <div className={cn("w-full mt-m mb-m flex align-center justify-center border-2 border-amber-600 rounded-full",variant==="inPage"?"rounded-sm":"", className)}>
       <div className={cn("grid grid-cols-[3fr_4fr_3fr] ",variant==="inPage"?"grid-cols-[2fr_6fr_2fr] text-2xl w-full":"" )}>
       {cartItem.quantity===1?
         <button className="flex justify-center items-center" onClick={()=>removeFromCart(cartItem.product)}><IconX className="size-2xl text-red-600"  /></button> :

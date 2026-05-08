@@ -23,7 +23,7 @@ export default function ProductPage(){
     return <Navigate to="/404" />
   }else{
     return(
-      <>
+      <div className="max-w-[1440px] m-auto">
       <Header className="static"/>
       <div className="flex min-h-[90vh] p-m">
         <div className="flex flex-col md:grid md:grid-cols-[4fr_3fr] gap-5 max-w-[600px] md:max-w-[1024px] bg-secondary m-auto px-5 py-4">
@@ -41,7 +41,7 @@ export default function ProductPage(){
         </div>
       </div>
       <Footer  className="bg-secondary-foreground text-secondary flex justify-center align-center p-5 md:py-10"/>
-      </>
+      </div>
     )
   }
 
