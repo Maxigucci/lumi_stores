@@ -3,7 +3,7 @@ import {blogs, categories, products} from "@/data/database.ts";
 import ProductCard from "@/components/cards/product_card";
 import CategoryCard from "@/components/cards/category_card";
 
-export default function ItemsGrid({title, variant, className}: {title?: string, variant: "blog" | "category" | "product", className?:string}){
+export default function ItemsGrid({title, variant, id, className}: {title?: string, variant: "blog" | "category" | "product", id?:string, className?:string}){
   
   let itemsArray: Blog[] | ProductCategory[] | Product[] = blogs;
   if (variant==="blog"){
@@ -15,7 +15,7 @@ export default function ItemsGrid({title, variant, className}: {title?: string, 
   }
   
   return (
-    <div className={className}>
+    <div id={id} className={className}>
       <div className="text-xl tracking-wide font-bold underline decoration-amber-600 text-center mb-4">{title}</div>
       <div className={(variant==="product")? "itemsGrid":"categoriesFlex"}>
       {itemsArray.map((item)=>{

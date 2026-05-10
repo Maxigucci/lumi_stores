@@ -1,4 +1,6 @@
 import {Routes, Route} from "react-router";
+import {useEffect} from "react";
+import {useLocation} from "react-router-dom";
 import {CartProvider} from "@/components/cart/cart_provider"
 import Header from "@/components/header";
 import {EmblaCarousel} from "@/components/Hero/carousel";
@@ -16,7 +18,7 @@ export default function App() {
     <CartProvider >
       <div className="h-full">
         <Routes>
-          <Route path="/" element={<Page />} />
+          <Route path="/" element={<HomePage />} />
           <Route path="/french-perfumes" element={<h1>french perfume</h1>} />
           <Route path="/arabic-perfumes" element={<h1>arabic perfume</h1>} />
           <Route path="/unboxed-perfumes" element={<h1>unboxed perfume</h1>} />
@@ -35,13 +37,19 @@ export default function App() {
   )
 }
 
-function Page(){
+function HomePage(){
+  const {hash} = useLocation();
+  useEffect(()=>{
+    if(hash==="#shop") document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" });
+  },[hash])
   return(
     <div className="max-w-[1440px] mx-auto h-full relative">
       <Header />
       <EmblaCarousel />
+      <div id="shop">
       <ItemsGrid title="Shop by Category" variant="category" className="mb-6.5"/>
       <ItemsGrid title="New Arrivals" variant="product" className="mb-10.75"/>
+      </div>
       <Footer  className="bg-secondary-foreground text-secondary flex justify-center align-center p-5 md:py-10"/>
     </div>
   )

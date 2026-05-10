@@ -2,7 +2,8 @@ import type {CartItem} from "@/data/database.ts";
 import {useNavigate} from "react-router-dom";
 import {useCart} from "@/components/cart/cart_provider";
 import Counter from "@/components/counter";
-import { IconTrash } from "@tabler/icons-react";
+import {IconTrash} from "@tabler/icons-react";
+
 
 export default function CartItem({cartItem}:{cartItem:CartItem}){
   const {removeFromCart} = useCart();
