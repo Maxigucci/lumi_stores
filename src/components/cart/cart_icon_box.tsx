@@ -1,4 +1,4 @@
-import {useNavigate} from "react-router-dom";
+import {useNavigate, useLocation} from "react-router-dom";
 import { IconShoppingCart} from "@/components/icons";
 import {useCart} from "@/components/cart/cart_provider";
 
@@ -17,8 +17,9 @@ export default function CartIconBox({color, className
   });
   
   const navigate = useNavigate();
+  const location = useLocation();
   const handleClick=()=>{
-    navigate("/cart");
+    if(location.pathname!=="/cart") navigate("/cart");
   }
   
   return (

@@ -19,7 +19,7 @@ export default function CartPage(){
   return(
     <div className="max-w-[1440px] m-auto bg-secondary">
       <Header className="" ref={headerRef} />
-      <div className="min-h-[90vh] flex flex-col gap-grid p-6" style={{paddingTop: headerHeight}}>
+      <div className="min-h-[90vh] flex flex-col gap-7 px-8 pb-4" style={{paddingTop: headerHeight+16}}>
         {
           cartItems.length===0?
           <div className="m-auto">

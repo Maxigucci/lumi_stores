@@ -6,8 +6,8 @@ import Counter from "@/components/counter";
 export default function ProductCard({product}: { product: Product }){
   const {cartItems,addToCart} = useCart();
   const existingItem = cartItems.find(item => item.product.name === product.name)
-  const navigate = useNavigate();
   
+  const navigate = useNavigate();
   const handleClick=()=>{
     navigate(`/product/${product.name}`);
   }
@@ -21,7 +21,7 @@ export default function ProductCard({product}: { product: Product }){
         <div className=" font-bold mt-m mb-xxs">{product.name}</div>
         <div className="text-muted-foreground mb-auto">{`\u20A6${product.price.toLocaleString()}`}</div>
         <div className="flex justify-center" onClick={e => e.stopPropagation()}>
-          {(existingItem)? <Counter cartItem={existingItem}/>: 
+          {(existingItem)? <Counter cartItem={existingItem} className="max-w-[200px]"/>: 
             <button onClick={e=>{e.stopPropagation(); addToCart(product, 1)}} className="w-fit bg-secondary-foreground text-secondary mt-m mb-m px-s py-xs rounded-sm">Add to Cart</button>
           }
         </div>

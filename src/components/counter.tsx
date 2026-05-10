@@ -11,11 +11,11 @@ export default function Counter({cartItem,variant,className}:{cartItem:CartItem,
   
   return (
     
-    <div className={cn("w-full mt-m mb-m flex align-center justify-center border-2 border-amber-600 rounded-full",variant==="inPage"?"rounded-sm":"", className)}>
+    <div className={cn("w-full my-m flex align-center justify-center border-2 border-amber-600 rounded-full",variant==="inPage"?"rounded-sm":"", className)}>
       <div className={cn("grid grid-cols-[3fr_4fr_3fr] ",variant==="inPage"?"grid-cols-[2fr_6fr_2fr] text-2xl w-full":"" )}>
-      {cartItem.quantity===1?
+      {cartItem.quantity===1&&variant!=="inCart"?
         <button className="flex justify-center items-center" onClick={()=>removeFromCart(cartItem.product)}><IconX className="size-2xl text-red-600"  /></button> :
-        <button className="flex justify-center items-center" onClick={() => {if (cartItem.quantity>1) updateCart(cartItem.product, cartItem.quantity-1)} }><IconMinus className="size-2xl"  /></button>
+        <button className={cn("flex justify-center items-center",variant==="inCart"&&cartItem.quantity===1?"bg-black/15 rounded-tl-full rounded-bl-full":"")} onClick={() => {if (cartItem.quantity>1) updateCart(cartItem.product, cartItem.quantity-1)} } disabled={variant==="inCart"&&cartItem.quantity===1}><IconMinus className="size-2xl"  /></button>
       }
       <input type="text" inputMode="numeric" className={cn("min-w-0 bg-amber-600/20 text-center px-2", variant==="inPage"?"":"")} value={inputIsEmpty?"":cartItem.quantity} onChange={e => {
         const val = e.target.value.replace(/[^0-9]/g, "");
