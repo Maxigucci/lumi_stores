@@ -18,7 +18,7 @@ export default function HamburgerMenu(){
           <SheetHeader><CartIconBox className="bg-accent text-foreground flex p-1 w-fit"/></SheetHeader>
           <div className="w-full">
             <Nav variant="column" className="mb-s w-full items-start divide-y-2 border-y-2 [&>*]:p-m [&>*]:w-full" collapseCenter={false}/>
-            <div className="flex justify-center"><IconBrandInstagram className="h-10 w-10"/></div>
+            <div className="flex justify-center"><a href="https://www.instagram.com/lumistores.ng?igsh=MWMzc3g5a3VxNW50eA=="><IconBrandInstagram className="h-10 w-10"/></a></div>
           </div>
         </SheetContent>
       </Sheet>

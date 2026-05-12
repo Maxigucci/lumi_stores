@@ -14,8 +14,8 @@ export default function CartItem({cartItem}:{cartItem:CartItem}){
   }
   
   return (
-    <div className="max-w-[1024px] w-full mx-auto ">
-      <div className="flex gap-3 mb-3" onClick={handleClick}>
+    <div className="max-w-[1024px] w-full mx-auto mb-6">
+      <div className="flex gap-3 mb-2" onClick={handleClick}>
         <img src={cartItem.product.images[0]} alt={cartItem.product.name} className="w-[30%] max-w-[150px] aspect-[1/1]"/>
         <div className="">
           <div className="font-bold mb-1">{cartItem.product.name}</div>

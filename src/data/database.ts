@@ -418,7 +418,7 @@ export const products: Product[] = [
     images: ["/imgs/perfume (14).webp"]
   },
   {
-    name: "Bade’e Al Oud (Oud for Glory) Lattafa | 100ml ",
+    name: "Bade'e Al Oud (Oud for Glory) Lattafa | 100ml",
     price: 62000,
     description:
       "Rich oud and smoky incense wrapped in sweet spices. A regal and bold fragrance that commands respect. Top Notes: Spices, Saffron Heart Notes: Oud, Rose Base Notes: Amber, Musk, Vanilla",

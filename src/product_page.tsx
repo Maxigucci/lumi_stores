@@ -14,13 +14,14 @@ export default function ProductPage(){
   const product:Product|undefined = products.find(item=>item.name===name);
   const {cartItems,addToCart} = useCart();
   const existingItem:CartItem|undefined = cartItems.find(item => item.product.name === product?.name);
+  console.log(product)
   
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
   
   if(!product){
-    return <Navigate to="/404" />
+    return <Navigate to="/404" replace />
   }else{
     return(
       <div className="max-w-[1440px] m-auto">

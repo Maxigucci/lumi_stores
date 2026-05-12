@@ -48,7 +48,7 @@ function HomePage(){
       <EmblaCarousel />
       <div id="shop">
       <ItemsGrid title="Shop by Category" variant="category" className="mb-6.5"/>
-      <ItemsGrid title="New Arrivals" variant="product" className="mb-10.75"/>
+      <ItemsGrid title="Explore the Collection" variant="product" className="mb-10.75"/>
       </div>
       <Footer  className="bg-secondary-foreground text-secondary flex justify-center align-center p-5 md:py-10"/>
     </div>
