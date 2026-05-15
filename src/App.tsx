@@ -43,8 +43,8 @@ function HomePage(){
     if(hash==="#shop") document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" });
   },[hash])
   return(
-    <div className="max-w-[1440px] mx-auto h-full relative">
-      <Header />
+    <div className="max-w-[1440px] mx-auto min-h-screen">
+      <Header className="max-w-full"/>
       <EmblaCarousel />
       <div id="shop">
       <ItemsGrid title="Shop by Category" variant="category" className="mb-6.5"/>

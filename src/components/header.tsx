@@ -11,7 +11,7 @@ const logoWhite = "/imgs/lumi_logo(white).png";
 export default function Header({ref,className}:{ref?:React.RefObject<HTMLElement|null>, className?:string}) {
   
   return (
-    <header className= {cn(isDark() ? "light": "light", " text-base bg-secondary/95 backdrop-blur-xs flex items-center justify-between px-s py-xs fixed w-full z-50  top-0",className)} ref={ref}>
+    <header className= {cn(isDark() ? "light": "light", " text-base bg-secondary/95 backdrop-blur-xs flex items-center justify-between px-s py-xs  sticky top-0 w-full z-50 max-w-full",className)} ref={ref}>
       <div className="flex gap-2 items-center" >
         <HamburgerMenu />
         <img src={isDark() ? logoWhite: logoBlack} alt="lumi_logo" className="logo"/>

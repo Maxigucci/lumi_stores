@@ -43,7 +43,7 @@ export function EmblaCarousel() {
   }, [emblaApi])
 
   return (
-    <div className={cn("embla relative", "w-full h-[60%] md:h-[80%] lg:h-[90%] min-h-[43vw] max-h-[700px] mb-10.75")}>
+    <div className={cn("embla relative", "w-full h-[60vh] md:h-[80vh] lg:h-[90vh] min-h-[43vw] max-h-[700px] mb-10.75")}>
       <div className="embla__viewport h-full" ref={emblaRef}>
         <div className="embla__container h-full">
           {slides.map((slide, i)=>(
