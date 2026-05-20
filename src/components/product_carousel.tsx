@@ -18,7 +18,7 @@ export default function ProductCarousel({images}: {images: string[]}){
         <div className="flex">
           {images.map((src,i)=>(
             <div key={i} className="min-w-full">
-              <img src={src} className="w-full aspect-square object-cover"/>
+              <img src={src} loading="lazy" className="w-full aspect-square object-cover"/>
             </div>
           ))}
         </div>
