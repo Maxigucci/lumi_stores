@@ -5,6 +5,11 @@ import { CartProvider } from "@/components/cart/cart_provider";
 import Header from "@/components/header";
 import { EmblaCarousel } from "@/components/Hero/carousel";
 import ItemsGrid from "@/components/ui/items_grid";
+import type {Blog, ProductCategory, Product} from "@/data/database.ts";
+import {blogs, categories, products} from "@/data/database.ts";
+import ProductCard from "@/components/cards/product_card";
+import CategoryCard from "@/components/cards/category_card";
+
 import { Toaster } from "@/components/ui/sonner";
 import Footer from "@/components/footer";
 
@@ -49,8 +54,18 @@ function HomePage() {
       <Header className="max-w-full" />
       <EmblaCarousel />
       <div id="shop">
-        <ItemsGrid title="Shop by Category" variant="category" className="mb-6.5" />
-        <ItemsGrid title="Explore the Collection" variant="product" className="mb-10.75" />
+        <ItemsGrid title="Shop by Category" variant="category" className="mb-6.5" >
+          {categories.map(category=>
+            <CategoryCard category={category as ProductCategory} />
+          )}
+        </ItemsGrid>
+        <ItemsGrid title="Explore the Collection" variant="product"  className="mb-10.75">
+          {products.map(product=>
+            <div className="w-full bg-amber-700">
+              <ProductCard product={product as Product} />
+            </div>
+          )}
+        </ItemsGrid >
       </div>
       <Footer className="bg-secondary-foreground text-secondary flex justify-center align-center p-5 md:py-10" />
     </div>

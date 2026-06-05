@@ -34,7 +34,7 @@ export default function CartPage(){
     message += `\n*Total: ₦${total.toLocaleString()}*`;
     return message;
   };
-  const checkout=`https://wa.me/2349021619141?text=${encodeURIComponent(formatOrder())}`;
+  const checkout=`https://wa.me/2349130872909?text=${encodeURIComponent(formatOrder())}`;
   
   return(
     <div className="max-w-[1440px] m-auto bg-secondary">

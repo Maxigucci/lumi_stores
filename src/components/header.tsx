@@ -12,7 +12,7 @@ export default function Header({ref,className}:{ref?:React.RefObject<HTMLElement
   
   return (
     <header className= {cn(isDark() ? "light": "light", " text-base bg-secondary/95 backdrop-blur-xs flex items-center justify-between px-s py-xs  sticky top-0 w-full z-50 max-w-full",className)} ref={ref}>
-      <div className="flex gap-2 items-center" >
+      <div className="flex gap-2 items-center max-w-[50%]" >
         <HamburgerMenu />
         <img src={isDark() ? logoWhite: logoBlack} alt="lumi_logo" className="logo"/>
       </div>
