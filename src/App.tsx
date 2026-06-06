@@ -28,7 +28,7 @@ export default function App() {
             <Route path="/arabic-perfumes" element={<h1>arabic perfume</h1>} />
             <Route path="/unboxed-perfumes" element={<h1>unboxed perfume</h1>} />
             <Route path="/blog" element={<h1>Blog</h1>} />
-            <Route path="/product/:name" element={<ProductPage />} />
+            <Route path="/product/:slug" element={<ProductPage />} />
             <Route path="/404" element={<Page404 />} />
             <Route path="/cart" element={<CartPage />} />
           </Routes>

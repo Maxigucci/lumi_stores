@@ -8,13 +8,14 @@ import Header from "@/components/header";
 import Footer from "@/components/footer";
 import ProductCarousel from "@/components/product_carousel.tsx";
 import Counter from "@/components/counter";
+import {slugify} from "@/lib/utils";
 
 export default function ProductPage(){
-  const {name} = useParams();
-  const product:Product|undefined = products.find(item=>item.name===name);
+  const {slug} = useParams();
+  const product:Product|undefined = products.find(item=>slugify(item.name)===slug);
   const {cartItems,addToCart} = useCart();
   const existingItem:CartItem|undefined = cartItems.find(item => item.product.name === product?.name);
-  console.log(product)
+  console.log(slugify(products[0].name))
   
   useEffect(() => {
     window.scrollTo(0, 0);

@@ -2,6 +2,7 @@ import {useNavigate} from "react-router-dom";
 import type {Product} from "@/data/database.ts";
 import {useCart} from "@/components/cart/cart_provider";
 import Counter from "@/components/counter";
+import {slugify} from "@/lib/utils";
 
 export default function ProductCard({product}: { product: Product }){
   const {cartItems,addToCart} = useCart();
@@ -9,7 +10,8 @@ export default function ProductCard({product}: { product: Product }){
   
   const navigate = useNavigate();
   const handleClick=()=>{
-    navigate(`/product/${product.name}`);
+    console.log(slugify(product.name))
+    navigate(`/product/${slugify(product.name)}`);
   }
   
   
