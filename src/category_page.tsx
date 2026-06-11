@@ -1,63 +1,51 @@
-import {useState,useEffect,useRef} from "react";
+import {useEffect} from "react";
+import {useParams} from "react-router-dom";
 import {useCart} from "@/components/cart/cart_provider";
-import {useNavigate} from "react-router-dom";
+import { Navigate } from "react-router-dom";
+import type {Product,ProductCategory,CartItem} from "@/data/database.ts";
+import {categories,products} from "@/data/database.ts";
 import Header from "@/components/header";
+import ItemsGrid from "@/components/ui/items_grid";
 import Footer from "@/components/footer";
-import CartItem from "@/components/cart/cart_item";
-import {IconShoppingCartPlus} from "@tabler/icons-react";
+import ProductCard from "@/components/cards/product_card";
+import CategoryCard from "@/components/cards/category_card";
+import Counter from "@/components/counter";
+import {slugify} from "@/lib/utils";
 
-export default function CartPage(){
-  const {cartItems} = useCart();
+export default function CategoryPage(){
+  const {slug} = useParams();
+  const category:ProductCategory|undefined = categories.find(item=>slugify(item.name)===slug);
+  console.log(category)
   
-  const headerRef = useRef<HTMLElement>(null)
-  const [headerHeight, setHeaderHeight] = useState(0)
   useEffect(() => {
     window.scrollTo(0, 0);
-    if (headerRef.current) {
-      setHeaderHeight(headerRef.current.offsetHeight)
-    }
-  }, [])
+  }, [slug]);
   
-  const navigate = useNavigate()
-  const toShop=()=>{
-    navigate("/#shop");
-  }
-  
-  let total = 0;
-  cartItems.forEach(item => total+=(item.product.price*item.quantity));
-  
-  const formatOrder = () => {
-    let message = "🛒 *Order Summary*\n\n";
-    cartItems.forEach(item => {
-      message += `• ${item.product.name}, x${item.quantity} — ₦${(item.product.price * item.quantity).toLocaleString()}\n`;
-    });
-    message += `\n*Total: ₦${total.toLocaleString()}*`;
-    return message;
-  };
-  const checkout=`https://wa.me/2349021619141?text=${encodeURIComponent(formatOrder())}`;
-  
-  return(
-    <div className="max-w-[1440px] m-auto bg-secondary">
-      <Header className="" ref={headerRef} />
-      <div className="min-h-[90vh] flex flex-col gap-7 px-8 pb-4" style={{paddingTop: headerHeight+16}}>
-        {
-          cartItems.length===0?
-          <div className="flex flex-col items-center m-auto bg-secondary">
-            <IconShoppingCartPlus className="size-[50%] text-muted-foreground mb-3" />
-            <div className="text-l mb-2">Your cart is empty!</div>
-            <button className="rounded-sm bg-amber-600 text-l text-white px-5 py-2" onClick={toShop}>Shop Now</button>
-          </div> :
-          <div>
-            {cartItems.map(item=> <CartItem key={item.product.name} cartItem={item}/>) }
-            <div className="max-w-[1024px] w-full mx-auto text-center sm:text-left">
-              <a href={checkout}>
-                <button className="text-lg w-full sm:w-fit text-center bg-amber-700 px-4 py-3 text-secondary font-medium rounded-sm mt-8" >Checkout  ( {`\u20A6${total.toLocaleString()}`} )</button>
-              </a>
-            </div>
-          </div>
-        }
+  if(!category){
+    return <Navigate to="/404" replace />
+  }else{
+    return(
+      <div className="max-w-[1440px] m-auto">
+        <Header className="static"/>
+        <div className="min-h-[90vh]">
+        <ItemsGrid title={`${category.name} Fragrances`} variant="product"  className="my-10.75">
+          {products
+            .filter(product => product.category===category.name)
+            .map(product => (
+              <div className="w-full bg-amber-700">
+                <ProductCard product={product as Product} />
+              </div>
+            ))
+          }
+        </ItemsGrid >
+        <ItemsGrid title="Shop by Category" variant="category" className="mb-6.5" >
+          {categories.map(category=>
+            <CategoryCard category={category as ProductCategory} />
+          )}
+        </ItemsGrid>
+        </div>
+        <Footer  className="bg-secondary-foreground text-secondary flex justify-center align-center p-5 md:py-10"/>
       </div>
-      <Footer className="bg-secondary-foreground text-secondary flex justify-center align-center p-5 md:py-10" />
-    </div>
-  )
+    )
+  }
 }

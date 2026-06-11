@@ -3,6 +3,7 @@ import {useNavigate} from "react-router-dom";
 import {useCart} from "@/components/cart/cart_provider";
 import Counter from "@/components/counter";
 import {IconTrash} from "@tabler/icons-react";
+import {slugify} from "@/lib/utils";
 
 
 export default function CartItem({cartItem}:{cartItem:CartItem}){
@@ -10,7 +11,7 @@ export default function CartItem({cartItem}:{cartItem:CartItem}){
   
   const navigate = useNavigate();
   const handleClick=()=>{
-    navigate(`/product/${cartItem.product.name}`);
+    navigate(`/product/${slugify(cartItem.product.name)}`);
   }
   
   return (

@@ -10,7 +10,6 @@ export default function ProductCard({product}: { product: Product }){
   
   const navigate = useNavigate();
   const handleClick=()=>{
-    console.log(slugify(product.name))
     navigate(`/product/${slugify(product.name)}`);
   }
   

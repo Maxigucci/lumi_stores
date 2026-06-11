@@ -254,14 +254,9 @@
   background: red;
 }
 
-.productCard {
-  
+.no-scrollbar{
+  scrollbar-width: none;
 }
-
-.blogsGrid {
-  
-}
-
-.blogsCard {
-  
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Android */
 }

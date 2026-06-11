@@ -31,7 +31,7 @@ export type CartItem = {
 //Data
 export const categories: ProductCategory[] = [
   {id: 1, name: "Western", image: "/imgs/french1.webp"},
-  {id: 2, name: "Oriental", image: "/imgs/yara_lattafa.jpg"},
+  {id: 2, name: "Oriental", image: "/imgs/yara_lattafa.webp"},
 ]
 
 export const blogs: Blog[] = [
@@ -237,7 +237,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "Delicate strength. Regal sensuality. | Fragrance Notes: Top: Saffron, Osmanthus, Magnolia Heart: Tuberose, Passion Fruit, Agarwood Base: Madagascar Vanilla, Myrrh, Ambroxan",
-    images: ["/imgs/creed1.webp", "/imgs/creed1.webp"]
+    images: ["/imgs/creed2.webp", "/imgs/creed1.webp"]
   },
   {
     id: 20,
@@ -260,7 +260,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "The Classic Gentleman's Stroll. A timeless scent that evokes the fresh countryside breeze and crisp tailored suits. Fragrance Notes: Top: Lemon, Verbena, Peppermint Heart: Violet Leaves Base: Sandalwood, Iris, Ambergris",
-    images: ["/imgs/GIT (1).webp", "/imgs/GIT (2).webp", "/imgs/GIT (1).webp"]
+    images: ["/imgs/GIT (3).webp", "/imgs/GIT (2).webp", "/imgs/GIT (1).webp"]
   },
   {
     id: 22,
@@ -270,6 +270,7 @@ export const products: Product[] = [
     description:
       "For the driven visionary who commands attention. Fragrance Notes: Top: Bergamot, Ginger, Apple Heart: Sage, Geranium, Juniper Berries Base: Vetiver, Tonka Bean, Amberwood",
     images: [
+      "/imgs/YSLD (3).webp",
       "/imgs/YSLD (2).webp",
       "/imgs/YSLD (1).webp"
     ]
@@ -281,7 +282,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "For the laid-back rebel with a vintage soul. Blue Jeans is a classic throwback with youthful energy. Fragrance Notes: Top: Bergamot, Juniper, Anise, Basil Heart: Lavender, Jasmine, Rose, Sage Base: Vanilla, Amber, Sandalwood, Cedarwood",
-    images: ["/imgs/BLUEJ (2).webp", "/imgs/BLUEJ (1).webp", "/imgs/BLUEJ (1).webp"]
+    images: ["/imgs/BLUEJ (3).webp", "/imgs/BLUEJ (2).webp", "/imgs/BLUEJ (1).webp"]
   },
   {
     id: 24,
@@ -308,7 +309,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "Eros is seductive and bold, inspired by Greek mythology's god of love. The perfect balance of freshness and sensuality. Fragrance Notes: Top: Mint, Green Apple, Lemon Heart: Tonka Bean, Geranium, Ambroxan Base: Vanilla, Vetiver, Oakmoss, Cedarwood",
-    images: ["/imgs/VE.webp", "/imgs/VE.png"]
+    images: ["/imgs/VE(1).webp", "/imgs/VE.webp"]
   },
   {
     id: 27,
@@ -345,7 +346,6 @@ export const products: Product[] = [
       "A dark, luxurious take on the original — Black Leather blends smoky spices with rich leather and warm woods. Fragrance Notes: Top: Bergamot, Grapefruit Heart: Cinnamon, Saffron, Paprika Base: Leather, Vetiver, Tobacco",
     images: [
       "/imgs/Viktor&Rolf Spicebomb Black Leather EDP 90ml (2).webp",
-      "/imgs/Viktor&Rolf Spicebomb Black Leather EDP 90ml (1).webp",
       "/imgs/Viktor&Rolf Spicebomb Black Leather EDP 90ml (1).webp"
     ]
   },
@@ -357,7 +357,6 @@ export const products: Product[] = [
     description:
       "An earthy, grounded fragrance with a spark of citrus fire. Timeless, masculine, and refined. Top Notes: Orange, Grapefruit Heart Notes: Flint, Pepper, Geranium Base Notes: Vetiver, Cedar, Benzoin",
     images: [
-      "/imgs/Terre d'Hermès Hermès  100ml  EDT.webp",
       "/imgs/Terre d'Hermès Hermès  100ml  EDT.webp"
     ]
   },
@@ -368,7 +367,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "A tech-driven scent with creamy lavender and futuristic citrus. Youthful, daring, and undeniably different. Top Notes: Lemon Zest, Lavender Heart Notes: Apple, Patchouli, Smoke Base Notes: Vanilla, Vetiver",
-    images: ["/imgs/phantom.webp", "/imgs/phantom.webp"]
+    images: ["/imgs/phantom.webp"]
   },
   {
     id: 32,
@@ -377,7 +376,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "Fresh, bold, and built for the man who never backs down. A clash of marine brightness and smoky woods that commands attention. Top Notes: Grapefruit, Marine Accord Heart Notes: Bay Leaf, Jasmine Base Notes: Guaiac Wood, Oakmoss, Ambergris",
-    images: ["/imgs/invictus.webp", "/imgs/invictus.webp"]
+    images: ["/imgs/invictus.webp"]
   },
   {
     id: 33,
@@ -386,7 +385,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "A rebellious blend of spice and sweet warmth. Bad Boy strikes the perfect balance between danger and charm. Top Notes: Black Pepper, White Pepper, Bergamot Heart Notes: Cedarwood, Sage Base Notes: Tonka Bean, Cacao, Amberwood",
-    images: ["/imgs/BadBoy.webp", "/imgs/BadBoy.webp"]
+    images: ["/imgs/BadBoy.webp"]
   },
   {
     id: 34,
@@ -395,7 +394,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "Cool, clean, and endlessly confident. A modern classic that blends freshness with warm depth. Top Notes: Grapefruit, Lemon, Mint Heart Notes: Ginger, Nutmeg, Jasmine Base Notes: Sandalwood, Cedar, Incense, Vetiver",
-    images: ["/imgs/Blue De Chanel.webp", "/imgs/Blue De Chanel.webp"]
+    images: ["/imgs/Blue De Chanel.webp"]
   },
   {
     id: 35,
@@ -404,7 +403,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "Feminine, flirty, and irresistibly luxurious. A velvety bouquet of rose with a juicy, spicy twist. Top Notes: Lychee, Rhubarb, Bergamot Heart Notes: Turkish Rose, Peony, Musk Base Notes: Vanilla, Cashmeran, Incense",
-    images: ["/imgs/delina.webp", "/imgs/delinas.webp"]
+    images: ["/imgs/delina.webp"]
   },
   {
     id: 36,
@@ -422,7 +421,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "Chic and romantic with a whisper of mystery. The scent of modern femininity — elegant, warm, and effortlessly sensual. Top Notes: Blackcurrant Nectar Heart Notes: Rose de Mai, Freesia Base Notes: Patchouli, Vanilla, Ambroxan",
-    images: ["/imgs/sgap (1).webp", "/imgs/sgap (1).webp", "/imgs/sgap (2).webp"]
+    images: ["/imgs/sgap (1).webp", "/imgs/sgap (2).webp"]
   },
   {
     id: 38,
@@ -440,7 +439,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "Bold and glamorous with a dual personality. Sweet elegance wrapped in seductive darkness. Top Notes: Almond, Coffee Heart Notes: Jasmine Sambac, Tuberose Base Notes: Tonka Bean, Cocoa, Vanilla",
-    images: ["/imgs/goodgirl.webp", "/imgs/goodgirl.webp"]
+    images: ["/imgs/goodgirl.webp"]
   },
   {
     id: 40,
@@ -449,7 +448,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "Romantic, radiant, and full of charm. A blooming floral with a soft, elegant trail. Top Notes: Blood Orange, Mandarin, Bergamot Heart Notes: Grasse Rose, Peony, Lily-of-the-Valley Base Notes: Musk, Tonka Bean, Vanilla",
-    images: ["/imgs/missdior.webp", "/imgs/missdior.webp"]
+    images: ["/imgs/missdior.webp"]
   },
   {
     id: 41,
@@ -458,7 +457,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "Timeless, iconic, and unmistakably feminine. A masterpiece of soft florals and powdery warmth. Top Notes: Aldehydes, Ylang-Ylang, Neroli Heart Notes: Jasmine, Rose, Iris Base Notes: Sandalwood, Vetiver, Vanilla",
-    images: ["/imgs/coco5.webp", "/imgs/coco5.webp"]
+    images: ["/imgs/coco5.webp"]
   },
   {
     id: 42,
@@ -467,7 +466,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "Effortlessly chic and boldly feminine. A fresh floral with an irresistible amber base. Top Notes: Orange, Bergamot, Grapefruit Heart Notes: Rose, Jasmine, Litchi Base Notes: Patchouli, Vetiver, Vanilla, White Musk",
-    images: ["/imgs/cocom.webp", "/imgs/cocom.webp"]
+    images: ["/imgs/cocom.webp"]
   },
   {
     id: 43,
@@ -476,7 +475,7 @@ export const products: Product[] = [
     category: "Western",
     description:
       "Smooth and warm with a hint of mystery. 9pm blends spices and amber for a captivating evening scent. Top Notes: Bergamot, Lavender Heart Notes: Cinnamon, Rose Base Notes: Amber, Musk, Vanilla",
-    images: ["/imgs/9PM.webp", "/imgs/9pm 1.webp"]
+    images: ["/imgs/9PM.webp"]
   },
   {
     id: 44,
@@ -535,10 +534,8 @@ export const products: Product[] = [
     description:
       "Raw, magnetic, and unapologetically masculine. | Fragrance Notes: Top: Calabrian Bergamot Heart: Sichuan Pepper, Lavender Base: Ambroxan, Cedarwood, Labdanum",
     images: [
-      "/imgs/CDS1.webp",
-      "/imgs/CDS2.webp",
       "/imgs/CDS3.webp",
-      "/imgs/CDS5.webp"
+      "/imgs/CDS1.webp"
     ]
   },
   // ── Oriental ──────────────────────────────────────────────────────────────
@@ -585,11 +582,7 @@ export const products: Product[] = [
     category: "Oriental",
     description:
       "Opulent oud layered with spices and vanilla sweetness. A seductive, long-lasting masterpiece. Top Notes: Saffron, Raspberry Heart Notes: Agarwood (Oud), Patchouli Base Notes: Vanilla, Amber",
-    images: [
-      "/imgs/perfume (16).webp",
-      "/imgs/swiss arabian.webp",
-      "/imgs/swiss arabian.webp"
-    ]
+    images: ["/imgs/perfume (16).webp"]
   },
   {
     id: 55,
@@ -598,7 +591,7 @@ export const products: Product[] = [
     category: "Oriental",
     description:
       "A rich leather and spice blend with floral undertones. Bold, sophisticated, and crafted for those who dare. Top Notes: Saffron, Black Pepper Heart Notes: Turkish Rose, Sage, Carnation Base Notes: Leather, Cypriol (Nagarmotha)",
-    images: ["/imgs/zaffiro.webp", "/imgs/zaffiro 1.webp"]
+    images: ["/imgs/zaffiro.webp"]
   },
   {
     id: 56,
@@ -607,6 +600,6 @@ export const products: Product[] = [
     category: "Oriental",
     description:
       "A radiant floral burst with a warm, sensual base. Yara captures the essence of elegance and charm with every spray. Top Notes: Bergamot, Orange Blossom Heart Notes: Jasmine, Rose Base Notes: Musk, Amber, Vanilla",
-    images: ["/imgs/yara.webp", "/imgs/yara 2.webp"]
+    images: ["/imgs/yara.webp", "/imgs/yara_lattafa.webp"]
   },
 ];

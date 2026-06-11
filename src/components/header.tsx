@@ -5,8 +5,8 @@ import HamburgerMenu from "@/components/hamburger_menu";
 import { cn, isDark } from "@/lib/utils";
 
 //
-const logoBlack = "/imgs/lumi_logo(black).png";
-const logoWhite = "/imgs/lumi_logo(white).png";
+const logoBlack = "/imgs/lumi_logo(black).webp";
+const logoWhite = "/imgs/lumi_logo(white).webp";
 
 export default function Header({ref,className}:{ref?:React.RefObject<HTMLElement|null>, className?:string}) {
   

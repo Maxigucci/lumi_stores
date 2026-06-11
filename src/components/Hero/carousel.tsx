@@ -11,7 +11,7 @@ type slideObj = {
   Content?: reactComponent;
 }
 
-const slide1Img = "/imgs/hero_perfumes.png";
+const slide1Img = "/imgs/hero_perfumes.webp";
 const slide2Img = "/imgs/hero_slide2_img.webp";
 const slide3Img = "/imgs/hero_slide3_img.webp";
 
@@ -43,7 +43,7 @@ export function EmblaCarousel() {
   }, [emblaApi])
 
   return (
-    <div className={cn("embla relative", "w-full h-[60vh] md:h-[80vh] lg:h-[90vh] min-h-[43vw] max-h-[700px] mb-10.75")}>
+    <div className={cn("embla relative", "w-full h-[60vh] md:h-[80vh] lg:h-[90vh] min-h-[43vw] lg:min-h-0 max-h-[700px] mb-10.75")}>
       <div className="embla__viewport h-full" ref={emblaRef}>
         <div className="embla__container h-full">
           {slides.map((slide, i)=>(

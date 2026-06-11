@@ -14,6 +14,7 @@ import { Toaster } from "@/components/ui/sonner";
 import Footer from "@/components/footer";
 
 const ProductPage = lazy(() => import("@/product_page"));
+const CategoryPage = lazy(() => import("@/category_page"));
 const Page404 = lazy(() => import("@/404"));
 const CartPage = lazy(() => import("@/cart_page"));
 
@@ -29,6 +30,7 @@ export default function App() {
             <Route path="/unboxed-perfumes" element={<h1>unboxed perfume</h1>} />
             <Route path="/blog" element={<h1>Blog</h1>} />
             <Route path="/product/:slug" element={<ProductPage />} />
+            <Route path="/category/:slug" element={<CategoryPage />} />
             <Route path="/404" element={<Page404 />} />
             <Route path="/cart" element={<CartPage />} />
           </Routes>
@@ -54,7 +56,7 @@ function HomePage() {
       <Header className="max-w-full" />
       <EmblaCarousel />
       <div id="shop">
-        <ItemsGrid title="Shop by Category" variant="category" className="mb-6.5" >
+        <ItemsGrid title="Shop by Category" variant="category" className="mb-6.5 no-scrollbar" >
           {categories.map(category=>
             <CategoryCard category={category as ProductCategory} />
           )}
