@@ -1,15 +1,13 @@
 import {useEffect} from "react";
 import {useParams} from "react-router-dom";
-import {useCart} from "@/components/cart/cart_provider";
 import { Navigate } from "react-router-dom";
-import type {Product,ProductCategory,CartItem} from "@/data/database.ts";
+import type {Product,ProductCategory} from "@/data/database.ts";
 import {categories,products} from "@/data/database.ts";
 import Header from "@/components/header";
 import ItemsGrid from "@/components/ui/items_grid";
 import Footer from "@/components/footer";
 import ProductCard from "@/components/cards/product_card";
 import CategoryCard from "@/components/cards/category_card";
-import Counter from "@/components/counter";
 import {slugify} from "@/lib/utils";
 
 export default function CategoryPage(){

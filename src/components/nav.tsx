@@ -27,10 +27,10 @@ export default function Nav({className, variant="row", collapseCenter}:{classNam
             <>
             <NavigationMenuTrigger>Categories</NavigationMenuTrigger>
             <NavigationMenuContent className="flex flex-col gap-s">
-              <NavigationMenuLink asChild>
+              <NavigationMenuLink >
                 <Link to="/category/western">Western</Link>
               </NavigationMenuLink>
-              <NavigationMenuLink asChild>
+              <NavigationMenuLink>
                 <Link to="/category/oriental">Oriental</Link>
               </NavigationMenuLink>
             </NavigationMenuContent>
@@ -41,10 +41,10 @@ export default function Nav({className, variant="row", collapseCenter}:{classNam
                 <CollapsibleTrigger render={<button className="text-center">Categories
             <IconChevronDown className="ml-auto inline group-data-[panel-open]:rotate-180 transition-transform duration-300" /></button>} />
                 <CollapsibleContent className={cn("text-sm text-muted-foreground gap-s mt-s", (variant==="column")?"flex flex-col items-center":"", (!collapseCenter)?"items-start":"")} >
-                  <NavigationMenuLink asChild>
+                  <NavigationMenuLink>
                     <Link to="/category/western">Western</Link>
                   </NavigationMenuLink>
-                  <NavigationMenuLink asChild>
+                  <NavigationMenuLink>
                     <Link to="/category/oriental">Oriental</Link>
                   </NavigationMenuLink>
                 </CollapsibleContent>

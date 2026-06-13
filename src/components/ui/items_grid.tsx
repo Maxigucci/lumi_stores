@@ -4,7 +4,7 @@ export default function ItemsGrid({title, variant, id, className, children}: {ti
   
   return (
     <div id={id} className={className}>
-      <div className="text-xl tracking-wide font-bold underline decoration-amber-600 text-center mb-4">{title}</div>
+      <div className="text-xl tracking-wide font-bold font-sans underline decoration-gold text-center mb-4">{title}</div>
       <div className={(variant==="product")? "itemsGrid":"categoriesFlex"}>
         {children}
       </div>

@@ -13,7 +13,7 @@ export default function HamburgerMenu(){
   return (
     <div className="inline-flex items-center md:hidden">
       <Sheet>
-        <SheetTrigger><IconMenu2 className="h-l w-l text-foreground" /></SheetTrigger>
+        <SheetTrigger><IconMenu2 strokeWidth={1.25} className="h-l w-l text-foreground" /></SheetTrigger>
         <SheetContent>
           <SheetHeader><CartIconBox className="bg-accent text-foreground flex p-1 w-fit"/></SheetHeader>
           <div className="w-full">

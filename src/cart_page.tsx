@@ -45,13 +45,13 @@ export default function CartPage(){
           <div className="flex flex-col items-center m-auto bg-secondary">
             <IconShoppingCartPlus className="size-[50%] text-muted-foreground mb-3" />
             <div className="text-l mb-2">Your cart is empty!</div>
-            <button className="rounded-sm bg-amber-600 text-l text-white px-5 py-2" onClick={toShop}>Shop Now</button>
+            <button className="rounded-sm bg-gold text-l text-white px-5 py-2" onClick={toShop}>Shop Now</button>
           </div> :
           <div>
             {cartItems.map(item=> <CartItem key={item.product.name} cartItem={item}/>) }
             <div className="max-w-[1024px] w-full mx-auto text-center sm:text-left">
               <a href={checkout}>
-                <button className="text-lg w-full sm:w-fit text-center bg-amber-700 px-4 py-3 text-secondary font-medium rounded-sm mt-8" >Checkout  ( {`\u20A6${total.toLocaleString()}`} )</button>
+                <button className="text-md w-4/5 sm:w-fit text-center bg-secondary-foreground px-4 py-3 text-secondary font-medium rounded-sm mt-8" >Checkout:  ( {`\u20A6${total.toLocaleString()}`} )</button>
               </a>
             </div>
           </div>

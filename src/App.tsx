@@ -25,9 +25,6 @@ export default function App() {
         <Suspense fallback={null}>
           <Routes>
             <Route path="/" element={<HomePage />} />
-            <Route path="/french-perfumes" element={<h1>french perfume</h1>} />
-            <Route path="/arabic-perfumes" element={<h1>arabic perfume</h1>} />
-            <Route path="/unboxed-perfumes" element={<h1>unboxed perfume</h1>} />
             <Route path="/blog" element={<h1>Blog</h1>} />
             <Route path="/product/:slug" element={<ProductPage />} />
             <Route path="/category/:slug" element={<CategoryPage />} />
@@ -55,7 +52,7 @@ function HomePage() {
     <div className="max-w-[1440px] mx-auto min-h-screen">
       <Header className="max-w-full" />
       <EmblaCarousel />
-      <div id="shop">
+      <div id="shop" className="scroll-mt-20">
         <ItemsGrid title="Shop by Category" variant="category" className="mb-6.5 no-scrollbar" >
           {categories.map(category=>
             <CategoryCard category={category as ProductCategory} />

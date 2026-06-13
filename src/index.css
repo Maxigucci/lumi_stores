@@ -2,13 +2,15 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
+@import "@fontsource-variable/cormorant-garamond";
 @import "@fontsource-variable/plus-jakarta-sans";
 @source "../src";
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-    --font-heading: 'Geist Variable', sans-serif;
+    --font-heading: 'Cormorant Garamond Variable', sans-serif;
     --font-sans: "Plus Jakarta Sans Variable", sans-serif;
+    --color-gold: var(--gold);
     --color-sidebar-ring: var(--sidebar-ring);
     --color-sidebar-border: var(--sidebar-border);
     --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -89,6 +91,7 @@
 :root, .light {
     --background: oklch(1 0 0);
     --foreground: oklch(0.141 0.005 285.823);
+    --gold: #C9922A;
     --card: oklch(1 0 0);
     --card-foreground: oklch(0.141 0.005 285.823);
     --popover: oklch(1 0 0);
@@ -167,12 +170,12 @@
     @apply bg-background text-foreground;
     }
   html {
-    @apply font-sans;
+    @apply font-sans scroll-smooth;
     }
 }
 
 .logo {
-  @apply h-9 w-fit;
+  @apply h-9 w-fit max-w-24;
 }
 
 .headerIcon {
@@ -259,4 +262,24 @@
 }
 .no-scrollbar::-webkit-scrollbar {
   display: none; /* Chrome, Safari, Android */
+}
+
+.hero-overlay-css {
+  background: linear-gradient(
+    to top,
+    rgba(28, 28, 26, 0.85) 0%,
+    rgba(28, 28, 26, 0.25) 55%,
+    transparent 100%
+  );
+}
+
+.hero-title-css {
+  font-family: "Cormorant Garamond Variable", serif;
+  font-size: clamp(48px, 6.5vw, 80px);
+}
+
+@media (max-width: 640px) {
+  .hero-title-css {
+    font-size: clamp(40px, 11vw, 56px);
+  }
 }

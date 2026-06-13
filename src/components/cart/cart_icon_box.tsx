@@ -24,7 +24,7 @@ export default function CartIconBox({color, className
   
   return (
     <div className={className} onClick={handleClick}>
-    <IconShoppingCart className="h-l w-l" color={color}/>
+    <IconShoppingCart strokeWidth={1.25} className="h-l w-l" color={color}/>
     <span className="cartItemsCounter">{numOfItemsInCart}</span>
     </div>
   )
