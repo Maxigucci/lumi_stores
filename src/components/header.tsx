@@ -17,7 +17,7 @@ export default function Header({ref,className}:{ref?:React.RefObject<HTMLElement
         {/*<img src={isDark() ? logoWhite: logoBlack} alt="lumi_logo" className="logo"/> */}
       </div>
       <Nav className="hidden md:flex absolute left-1/2 -translate-x-1/2"/>
-      <CartIconBox className="bg-accent text-foreground flex p-1" />
+      <CartIconBox className="bg-accent text-foreground flex p-1 cursor-pointer" />
     </header>
   )
 }

@@ -46,7 +46,7 @@ export default function HeroMain({ selectedIndex, slideCount }: HeroMainProps) {
       <div className="absolute inset-0 hero-overlay-css" />
 
       {/* Content */}
-      <div className="relative z-10 flex flex-col pb-20 md:pb-22 px-6 md:px-14 max-w-[520px] pointer-events-auto">
+      <div className="relative z-10 flex flex-col pb-20 md:pb-22 px-6 md:px-14 max-w-[640px] pointer-events-auto">
 
         {/* Gold line */}
         <div className="h-px w-3/5 bg-[#A8843C] mb-7" />
@@ -67,7 +67,7 @@ export default function HeroMain({ selectedIndex, slideCount }: HeroMainProps) {
         <div className="flex items-center gap-7">
           <button
             
-            className="inline-flex items-center gap-2.5 px-7 py-3 bg-[#A8843C] text-white text-[10px] font-medium tracking-[0.22em] uppercase transition-all duration-200 hover:bg-[#C4A35A] hover:gap-4"
+            className="inline-flex items-center gap-2.5 px-7 py-3 bg-[#A8843C] text-white text-[10px] font-medium tracking-[0.22em] uppercase transition-all duration-200 hover:bg-[#C4A35A] hover:gap-4 cursor-pointer"
             onClick={toShop}
           >
             Shop Now
